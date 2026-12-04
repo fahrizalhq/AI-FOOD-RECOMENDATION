@@ -1,0 +1,417 @@
+nama,kategori,bahan,cita_rasa,kalori,protein,lemak,karbohidrat,vegetarian,alergi,waktu_masak
+Gulai Pisang Telur,Gulai & Semur,"cabai merah, ebi, gula, merica, pisang tanduk, santan, telur",pedas manis gurih,258,7.2,24.5,5.5,tidak,telur;udang,50
+Woku Ikan Kembung Manado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun pandan, ikan kembung banjar, jahe, jeruk nipis, kunyit, serai, tomat",pedas asam segar,152,21.6,4.1,7.6,tidak,ikan,30
+Bistik Ayam,Ayam,"ayam, bawang merah, bawang putih, daun bawang, gula merah, jahe, kemiri, kentang, kicap manis, merica, seledri, telur, wortel",pedas manis gurih,418,22.6,28.1,18.8,tidak,telur,45
+Gulai Sungua Dan Kemumu,Gulai & Semur,"bahan cemplung, bawang merah, bawang putih, bunga lawang, cabai merah, cabai rawit, cengkeh, daging sapi, daun jeruk, jahe, kapulaga, kemumu, kunyit, lengkuas, merica, santan, serai",pedas gurih segar,1080,14.0,114.3,18.7,tidak,-,60
+Balado Ikan Tongkol,Seafood,"bawang merah, bawang putih, cabai merah, gula, ikan tongkol, jahe, kemiri, ketumbar, lengkuas, tomat",pedas manis asam,100,13.7,1.5,8.0,tidak,ikan,60
+Sambal Goreng Kentang Hati Sapi,Daging,"bawang merah, bawang putih, cabai merah, cabai rawit, daging sapi, daun salam, gula, gula merah, jahe, kemiri, kentang, kunyit, merica, serai",pedas manis gurih,163,8.9,11.1,7.2,tidak,-,60
+Nasi Kuning Tanpa Kunyit,Nasi,"beras, daun jeruk, daun salam, santan, serai",gurih segar,223,3.7,12.6,25.6,ya,-,30
+Suir Ayam Sambal Matah,Ayam,"ayam, bawang merah, cabai merah, gula, jeruk nipis, terasi",pedas manis asam,120,7.0,9.1,2.5,tidak,udang,35
+Tahu Balado,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, gula, tahu",pedas manis,171,13.0,10.8,8.7,ya,kedelai,45
+Sayur Sup Baso Sosis,Sup,"bakso, bawang merah, bawang putih, daun bawang, merica, sosis, wortel",pedas,35,1.2,0.4,7.5,tidak,gluten,30
+Gulai Kikil Padang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daging sapi, daun jeruk, daun salam, gula, jahe, jintan, kemiri, kencur, ketumbar, kunyit, lengkuas, merica, santan, serai, tahu",pedas manis gurih,102,11.5,4.8,3.3,tidak,kedelai,60
+Telur Balado Minang,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, telur, tomat",pedas manis asam,128,7.9,5.8,10.9,ya,telur,30
+Krecek Pedas Ketofy,Sayur,"bawang merah, bawang putih, cabai merah, cabai rawit, diabetasol, kemiri, krecek sayur, santan",pedas gurih,204,5.0,16.3,10.6,ya,-,30
+Gulai Kuning Ikan Patin,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan patin, jahe, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai, tomat",pedas manis asam,1286,57.8,112.8,25.9,tidak,ikan,60
+Asem-Asem Daging Semarang,Sup,"bawang merah, bawang putih, belimbing sayur, buncis, cabai hijau, cabai merah, daging sapi, daun salam, kecap manis, lengkuas, tomat",pedas manis asam,253,8.8,2.2,52.0,tidak,kedelai,60
+Ikan Tongkol Balado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, serai, tongkol",pedas manis,465,32.2,8.4,70.5,tidak,ikan,30
+Tongseng Baso,Sup,"ayam, bakso, bawang merah, bawang putih, cabai merah, daun bawang, gula, kecap manis, ketumbar, kubis, saus tiram, tomat",pedas manis asam,160,3.3,8.7,18.0,tidak,kedelai;gluten;kerang,15
+Asam Padeh Ayam Fillet,Ayam,"asam jawa, ayam, bawang merah, bawang putih, cabai merah, daun jeruk, gula, jahe, kemiri, kunyit, lengkuas, serai",pedas manis asam,259,15.8,21.8,0.0,tidak,-,50
+Telur Puyuh Ikan Teri Balado,Seafood,"bawang merah, bawang putih, daun jeruk, daun salam, gula, ikan teri, jeruk nipis, sambal merah gilingan, telur, tempe, teroong, tomat",manis asam segar,67,5.2,1.0,9.5,tidak,telur;ikan;kedelai,90
+Bandeng Presto Tulang Lunak Dan Sambal,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, ikan bandeng, kuyit, lengkuas, merica, serai, telur, terasi, tomat",pedas manis asam,396,53.1,13.6,15.2,tidak,telur;udang;ikan,45
+Gulai Daun Singkong Padang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, daun singkong, gula, jahe, jintan, kemiri, kencur, ketumbar, kunyit, lengkuas, santan, serai",pedas manis gurih,348,10.0,28.0,19.0,ya,-,35
+Balado Jengkol,Sayur,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jengkol, lengkuas",pedas manis segar,222,5.6,1.3,46.8,tidak,-,30
+Gulai Telur Kacang Panjang Dan Kentang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, jahe, kacang panjang yang sudah, kentang, ketumbar, kunyit, lengkuas, santan, serai, telur",pedas gurih,660,23.4,46.5,43.0,ya,telur,35
+Rendang Ayam Padang,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,332,11.6,28.5,8.6,tidak,-,60
+Swike Ayam Jawa,Ayam,"ayam, bawang putih, jahe, kecap manis, lengkuas, merica, seledri, tomat",pedas manis asam,251,14.9,18.6,6.5,tidak,kedelai,30
+Asem Pindang Kacang Tempe,Sup,"bawang merah, bawang putih, belimbing wuluh, gula, kacang panjang, kemiri, ketumbar, kunyit, pindang, serai, tempe",manis asam gurih,203,15.7,8.6,18.0,tidak,kedelai,30
+Sayur Asem Jakarta,Sup,"asam jawa, bawang merah, bawang putih, cabai hijau, cabai merah, daun melinjo, daun salam, gula, jagung madu, jagung putri, kacang pajang, kacang tanah, kemiri, labu siam, lengkuas, melinjo, nangka, pepaya",pedas manis asam,849,28.0,32.6,117.1,ya,kacang,60
+Ayam Woku Kemangi,Ayam,"ayam, bawang merah, bawang putih, cabai hijau, cabai merah, daun bawang, daun jeruk, jahe, jeruk nipis, kemangi, kemiri, kunyit, lengkuas, serai",pedas asam gurih,173,10.6,14.5,0.0,tidak,-,45
+Sayur Sop Perkedel Daging Sambal Kecap,Sup,"bawang merah, bawang putih, buncis, cabai merah, daging sapi, daun bawang, gula, kecap manis, kentang, ketumbar, kubis, pala, seledri, tahu, telur, tempe, wortel",pedas manis,351,30.2,17.2,24.2,tidak,telur;kedelai,45
+Woku Telur Tahu Tempe,Telur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, kemangi, kemiri, kunyit, lengkuas, serai, tahu, telur, tempe, tomat",pedas manis asam,181,13.4,10.2,11.4,ya,telur;kedelai,30
+Gulai Tauco- Padang,Gulai & Semur,"bawang merah, buncis, cabai hijau, cabai merah, daun salam, jahe, santan, serai, tahu, tauco, tempe, wortel",pedas gurih,812,39.0,64.3,35.2,ya,kedelai,45
+Gulai Cincang Sapi,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daging sapi, daun jeruk, daun salam, gula, jahe, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,442,10.3,37.8,18.4,tidak,-,120
+Nasi Lengko Kecap,Nasi,"bawang putih, beras, kecap manis, tahu, tauge, tempe, timun",manis segar,266,17.9,9.1,30.6,ya,kedelai,25
+Ikan Asin Siam Balado,Seafood,"bawang merah, bawang putih, cabai hijau, gula, ikan asin siam, jeruk nipis, kentang, tomat",pedas manis asam,506,66.9,3.3,50.2,tidak,ikan,45
+Balado Ikan Sarden Jengkol,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, ikan sarden, jengkol, tomat",pedas manis asam,168,10.2,1.0,29.2,tidak,ikan,45
+Gulai Nangka,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemiri, ketumbar, kunyit, nangka, santan, serai",pedas manis gurih,199,4.4,16.5,10.7,ya,-,50
+Gangan Asam Kepala Patin,Sup,"asam jawa, bawang merah, bawang putih, gula, ikan patin kepala, jahe, kacang panjang, kemiri, kubis, kunyit, serai, timun, tomat",pedas manis asam,483,14.6,27.0,46.9,tidak,ikan,30
+Gulai Kikil,Gulai & Semur,"asam jawa, bawang merah, bawang putih, bunga lawang, cabai merah, cabai rawit, cengkeh, daging sapi, daun jeruk, daun salam, gula, kapulaga, kemiri, kunyit, lengkuas, pala, santan, serai",pedas manis asam,102,11.5,4.8,3.2,tidak,-,45
+Koro Tahu Jawa,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula merah, kemiri, koro, kunyit, lengkuas, santan, tahu",pedas manis gurih,237,9.8,19.5,7.6,ya,kedelai,55
+Pepes Ayam Sunda,Ayam,"ayam, bawang merah, bawang putih, cabai rawit, daun bawang, daun pisang, daun salam, gula, jahe, kemangi, kemiri, ketumbar, kunyit, lengkuas, merica, serai",pedas manis gurih,377,19.6,27.3,15.3,tidak,-,60
+Rendang Jengkol Padang,Daging,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, jengkol, kelapa",pedas manis,150,4.4,0.6,31.3,ya,-,65
+Telur Tahu Sambal Goreng,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, kecap manis, tahu, telur, tomat",pedas manis asam,278,20.6,17.5,10.1,ya,telur;kedelai,30
+Pindang Ikan Gabus,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, ikan gabus, jahe, kemangi, kunyit, lengkuas, nanas, serai, terasi, tomat",pedas asam gurih,132,23.0,1.1,7.9,tidak,udang;ikan,55
+Sambal Goreng Kentang,Sayur,"bawang merah, bawang putih, cabai merah, gula, kentang",pedas manis,77,2.6,0.3,16.8,ya,-,45
+Sayur Ketupat,Nasi,"bawang merah, bawang putih, cabai merah, daun bawang, daun salam, ebi, gula merah, kentang, lengkuas, pepaya, petai, santan",pedas manis gurih,542,10.2,48.7,24.6,tidak,udang,30
+Semur Ikan,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, ikan mas, jahe, jeruk nipis, kecap manis, kemiri, ketumbar, kuning, lengkuas, merica, serai, tahu, tomat",pedas manis asam,298,23.5,16.2,15.6,tidak,ikan;kedelai,45
+Ayam Rica-Rica Jawa,Ayam,"ayam, bawang merah, bawang putih, cabai rawit, daun bawang, daun salam, gula, jahe, jeruk nipis, kemangi, kemiri, kunyit, lengkuas, merica, serai, tomat",pedas manis asam,388,22.5,29.9,7.5,tidak,-,30
+Kotok Udang Tahu Tempe,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, kemiri, lengkuas, santan, tahu, tempe, udang",pedas manis gurih,387,21.2,28.4,17.7,tidak,udang;kedelai,35
+Tumis Udang Balado,Seafood,"bawang merah, bawang putih, buncis, cabai merah, cabai rawit, daun bawang, udang",pedas,52,11.9,0.1,0.1,tidak,udang,20
+Tahu Tempe Balado,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, kecap manis, tahu, tempe, tomat",pedas manis asam,879,74.2,36.3,77.1,ya,kedelai,17
+Sop Ayam Bakso,Sup,"ayam, bawang merah, bawang putih, daging sapi, daun bawang, gubi, gula, merica, seledri, wortel",pedas manis,413,3.1,36.7,18.4,tidak,-,40
+Balado Tahu Suwir Tongkol,Seafood,"bawang merah, bawang putih, cabai merah, gula, ikan tongkol, lengkuas, tahu, tomat",pedas manis asam,36,2.6,2.2,2.2,tidak,ikan;kedelai,45
+Tuna Goreng Balado,Seafood,"bawang merah, bawang putih, cabai merah, gula, ikan tuna, jeruk nipis, kacang panjang, ketumbar, tomat",pedas manis asam,79,2.8,0.8,15.4,tidak,ikan,45
+Sayur Lodeh Kacang Panjang Tempe,Sup,"bawang merah, bawang putih, cabai merah, daun salam, gula, kacang panjang, kunyit, santan, serai, tempe",pedas manis gurih,160,10.2,8.1,13.5,ya,kedelai,25
+Sayur Asem Dayak,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, ikan baung, jeruk nipis, kemiri, kunyit, lengkuas, terasi",pedas asam gurih,507,31.3,23.7,41.9,tidak,udang;ikan,30
+Rawon Manisa Kentang,Sup,"bawang merah, bawang putih, cabai merah, daun bawang, gula, jahe, kentang, ketumbar, kluwek, lengkuas, manisa, merica, serai",pedas manis,152,4.9,6.2,19.3,ya,-,35
+Gulai Ayam Daun Singkong Padang,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, daun singkong, jahe, kemiri, ketumbar, kunyit, lengkuas, santan",pedas gurih segar,317,12.8,27.0,8.4,tidak,-,30
+Gulai Jamur Grigit,Gulai & Semur,"bawang merah, bawang putih, cabai merah, jamur, kentang, kubis, santan, wortel",pedas gurih,287,5.3,23.4,18.4,ya,-,35
+Semur Tahu Telur,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, gula, kecap manis, lengkuas, tahu, telur",pedas manis,51,3.3,2.4,4.2,ya,telur;kedelai,35
+Asam Padeh Patin,Seafood,"asam jawa, bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, gula, ikan patin, jahe, kunyit",pedas manis asam,1483,175.3,67.8,42.4,tidak,ikan,35
+Plencing Kangkung Jawa,Sayur,"asam jawa, bawang merah, cabai rawit, gula merah, kangkung, kecambah, terasi",pedas manis asam,325,2.3,0.6,78.0,tidak,udang,20
+Sayur Lodeh Rebung Kacang,Sup,"bawang merah, bawang putih, cabai rawit, gula, kacang panjang, kemiri, kunyit, lengkuas, petai, rebung, santan",pedas manis gurih,103,2.9,7.6,6.3,ya,-,20
+Sambal Goreng Kentang Wortel,Sayur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, kentang, kunyit, lengkuas, wortel",pedas manis,158,5.3,1.5,32.5,ya,-,25
+Rendang Daging Sapi,Daging,"bawang merah, bawang putih, cabai merah, cengkeh, daging sapi, daun jeruk, daun salam, gula, kapulaga, ketumbar, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,281,3.9,27.7,8.8,tidak,-,190
+Nasi Liwet Daun Jeruk,Nasi,"bawang merah, bawang putih, beras, cabai merah, daun jeruk, daun salam, daun suji, serai",pedas segar,189,4.5,2.1,38.5,ya,-,30
+Pepes Tahu,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, daun pisang, gula, kemangi, kemiri, kencur, ketumbar, tahu",pedas manis gurih,95,6.1,6.1,5.4,ya,kedelai,30
+Sayur Asem Sunda,Sup,"asam jawa, bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, daun melinjo, daun salam, gula, jagung, jahe, kacang tanah, kecap manis, labu siam japen, lengkuas, melinjo, terasi, terong",pedas manis asam,170,9.1,11.3,11.8,tidak,kacang;udang;kedelai,25
+Ikan Tongkol Balado- Padang,Seafood,"bawang merah, bawang putih, cabai merah, ikan tongkol, jeruk nipis, tahu",pedas asam,206,24.2,5.9,15.4,tidak,ikan;kedelai,45
+Gulai Kuning Baung Melayu,Gulai & Semur,"asam kandis, bawang merah, bawang putih, cabai rawit, daun jeruk, daun ruku, daun salam, ikan baung betutu, jahe, kacang panjang, ketumbar, kunyit, lengkuas, rimbang, santan, serai",pedas asam gurih,941,14.6,88.6,37.0,tidak,ikan,50
+Besengek Tempe Jawa Tengah,Tahu & Tempe,"cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemiri, ketumbar, kunyit, santan, tempe",pedas manis gurih,182,12.6,11.7,8.7,ya,kedelai,60
+Ketupat Kari Sambal Trasi,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula merah, kelapa, ketumbar, ketupat yg sudah jd, kubis, kunyit, merica, miri, tahu, tomat, trasi",pedas manis asam,203,8.1,11.6,18.4,ya,kedelai,80
+Ikan Asam Padeh,Seafood,"asam kandis, bawang merah, bawang putih, cabai merah, daun ruku ruku, ikan tongkol, kunyit, merica",pedas asam,93,11.8,1.3,8.7,tidak,ikan,55
+Asam Padeh Tahu Patin Buncis,Seafood,"asam kandis, bawang merah, bawang putih, buncis, cabai merah, ikan patin, kunyit, serai, tahu",pedas asam,251,26.6,12.4,9.6,tidak,ikan;kedelai,30
+Balado Ati Daging Sapi Empuk,Daging,"bawang merah, cabai merah, daging sapi, daun salam",pedas,171,10.0,13.8,1.9,tidak,-,45
+Ikan Teri Balado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, ikan teri, kacang tanah, tomat",pedas manis asam,120,14.1,2.1,10.6,tidak,kacang;ikan,40
+Rendang,Daging,"bawang merah, bawang putih, cabai merah, daging sapi, daun jeruk, daun salam, gula, jahe, ketumbar, lengkuas, merica, santan, serai",pedas manis gurih,921,14.7,87.8,34.6,tidak,-,35
+Soto Ayam Kuning Kental,Sup,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, gula, kemiri, ketumbar, kunyit, lengkuas, merica",pedas manis gurih,283,11.0,23.1,7.6,tidak,-,45
+Aneka Bacem,Tahu & Tempe,"ati ampela, ayam, bawang merah, bawang putih, daun salam, gula, gula merah, jahe, jintan, ketumbar, lengkuas, serai, tahu, tempe",pedas manis,582,36.6,28.0,50.6,tidak,kedelai,60
+Pindang Bawal,Sup,"asam jawa, bawang merah, bawang putih, cabai rawit, ikan bawal, kemangi, lengkuas, serai, terasi udang",pedas asam gurih,31,5.8,0.5,0.6,tidak,udang;ikan,45
+Nasi Uduk,Nasi,"bawang merah, bawang putih, beras, cabai merah, daun jeruk, daun salam, gula merah, kacang, kecap manis, lengkuas, santan, serai, tempe, teri",pedas manis gurih,1061,31.4,20.6,191.3,tidak,ikan;kedelai,60
+Sayur Asem,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, daun melinjo, daun salam, gula, gula merah, jagung manis, kacang tanah, kubis, labu siam, lengkuas, sawi manis",pedas manis asam,83,3.8,4.6,8.0,ya,kacang,30
+Semur Telur Jawa,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula, jintan, kecap manis, ketumbar, merica, serai, telur",pedas manis,224,8.9,11.6,22.0,ya,telur;kedelai,55
+Ikan Woku Belanga,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, gula, ikan salmon putih, ikan tongkol, jahe, jeruk nipis, kemangi, kunyit, merica, serai, tomat",pedas manis asam,212,14.3,3.4,32.5,tidak,ikan,45
+Semur Tahu Kecap,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, daun salam, gula, gula merah, kecap manis, kemiri, merica, tahu",pedas manis gurih,53,0.7,1.4,9.5,ya,kedelai,50
+Terong Balado,Sayur,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, gula merah, kemiri, terasi, terong, tomat",pedas manis asam,258,13.2,8.4,33.0,tidak,udang,15
+Opor Ayam Rindu Ibu,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, jintan, kemiri, ketumbar, kunyit, serai",pedas gurih segar,315,11.6,25.3,10.2,tidak,-,50
+Gulai Salai Pucuk Ubi Dan Jengkol,Gulai & Semur,"asam kandis, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, daun ubi direbus duluu lalu buang airnya, gula, ikan salai patin, jahe, jengkol dibelah, kunyit, lengkuas, santan, serai",pedas manis asam,425,6.0,43.2,10.7,tidak,ikan,35
+Gulai Nangka Padang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, jintan, kacang panjang, kemiri, ketumbar, kunyit, lengkuas, merica, nangka, santan, serai",pedas manis gurih,41,1.4,0.4,8.0,ya,-,75
+Gulai Ayam Rebung Tanpa Santan,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula merah, jahe, kemiri, ketumbar, kunyit, lengkuas, rebung, serai, tahu, tomat",pedas manis asam,111,6.9,8.5,2.0,tidak,kedelai,85
+Gulai Ikan Padang,Gulai & Semur,"asam kandis, bawang merah, bawang putih, belimbing wuluh, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan mas, jahe, kunyit, lengkuas, merica, santan, serai",pedas manis asam,335,30.1,16.1,18.3,tidak,ikan,50
+Ayam Sambal,Ayam,"ayam, bawang merah, bawang putih, gula, tomat",manis asam,184,11.3,15.5,0.0,tidak,-,35
+Tahu Sambal,Tahu & Tempe,"bawang merah, bawang putih, jahe, kemiri, kunyit, tahu, tomat",pedas asam gurih,97,5.5,5.8,6.8,ya,kedelai,30
+Singang Ikan,Seafood,"asam jawa, bawang merah, bawang putih, cabai merah, cabai rawit, ikan bandeng, kemangi, kemiri, kunyit, terong hijau bulat",pedas asam gurih,292,29.0,15.9,8.5,tidak,ikan,30
+Ikan Campur Jengkol Dan Terong Balado,Seafood,"bawang merah, bawang putih, cabai merah, ikan layang, jengkol, terong, tomat",pedas asam,259,15.1,12.2,21.8,tidak,ikan,75
+Pindang Campur Tahu,Sup,"bawang merah, bawang putih, cabai rawit, daun bawang, kemiri, tomat",pedas asam gurih,154,5.5,7.1,18.1,ya,-,25
+Tumis Tahu Kentang Baso Ikan,Sup,"bakso, bawang merah, bawang putih, cabai merah, daun bawang, gula, kentang, merica, tahu, terasi, tomat, wortel",pedas manis asam,111,6.5,4.5,12.6,tidak,udang;kedelai;gluten,60
+Pindang Jamur Tiram,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, jahe, jamur, kunyit, lengkuas, serai, tomat",pedas asam,30,1.9,0.1,5.5,ya,-,15
+Telur Goreng Balado,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, kemiri, serai, telur",pedas manis gurih,397,6.1,35.1,15.4,ya,telur,30
+Gulai Tahu Ayam Kangen Ibu,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemiri, kunyit, lengkuas, santan, serai, tahu",pedas manis gurih,492,17.9,44.2,6.7,tidak,kedelai,40
+Gulai Ikan Mas Padang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, ikan mas, jahe, kacang panjang, ketumbar, kunyit, lengkuas, santan, serai",pedas gurih segar,345,25.2,25.2,7.0,tidak,ikan,60
+Garang Asem Ati Masak Wajan,Gulai & Semur,"ati ampela, bawang merah, bawang putih, cabai merah, cabai rawit, daun pisang, daun salam, gula, jeruk nipis, santan, tomat",pedas manis asam,170,4.4,10.5,16.9,tidak,-,55
+Gulai Daun Labu,Gulai & Semur,"bawang merah, cabai rawit, daun labu, ikan teri, jahe, kunyit, lengkuas, santan, serai, tomat",pedas asam gurih,282,3.9,28.8,6.8,tidak,ikan,45
+Kacang Panjang Pedes Jawa,Sayur,"bawang merah, bawang putih, cabai rawit, daun salam, gula merah, kacang panjang, kemiri, lengkuas",pedas manis gurih,70,1.7,1.9,11.6,ya,-,30
+Ayam Balado,Ayam,"ayam, bawang merah, bawang putih, cabai merah, gula, jeruk nipis",pedas manis asam,254,14.1,18.4,8.0,tidak,-,50
+Balado Telur Padang,Telur,"bawang merah, bawang putih, cabai merah, gula, jeruk nipis, santan, telur",pedas manis asam,171,12.3,9.8,7.6,ya,telur,20
+Bistik Ayam Banjar,Ayam,"ayam, b merah, b putih, bawang bombay, daun bawang, gula merah, jahe, kecap manis, kemiri, kentang, merica, pala, seledri",pedas manis gurih,296,10.9,20.6,17.3,tidak,kedelai,75
+Pindang Ikan Patin Masak Kuning,Sup,"bawang merah, bawang putih, cabai merah, ikan patin, jahe, kemiri, kunyit, lengkuas, serai, tomat",pedas asam gurih,420,39.1,23.0,14.4,tidak,ikan,45
+Masak Habang Banjar,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, gula merah, jahe, kemiri, kencur, ketumbar, kunyit, serai, telur, terasi",pedas manis gurih,847,19.7,69.0,38.2,tidak,telur;udang,60
+Serabi Pandan Masak,Dessert,"gula, gula merah, pasta pandan, ragi, santan, telur, tepung beras, tepung terigu",manis gurih,389,4.8,32.2,25.2,ya,telur;gluten,50
+Tongseng Ayam Solo,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai rawit, daun bawang, daun jeruk, daun salam, kecap manis, kubis, kunyit, lengkuas, merica, santan, serai, tomat",pedas manis asam,173,10.6,14.5,0.0,tidak,kedelai,30
+Sate Daging Sapi,Sate,"bawang merah, bawang putih, cabai rawit, daging sapi, jeruk nipis, kacang tanah, kecap manis, margarine, merica",pedas manis asam,805,40.9,54.0,51.5,tidak,kacang;kedelai,60
+Kacang Panjang Tahu Masak Santan,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun salam, gula, kacang panjang, kemiri, ketumbar, kunyit, lengkuas, santan, serai, tahu",pedas manis gurih,769,15.6,74.7,21.9,ya,kedelai,35
+Bakso,Sup,"ayam, bakso, bawang bombay, bawang putih, daun bawang, gula, merica, seasoning, tahu",pedas manis,71,4.3,5.8,0.3,tidak,kedelai;gluten,30
+Rendang Ayam,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cengkeh, daun jeruk, gula, jahe, kemiri, lengkuas, merica, pala, santan, serai",pedas manis gurih,128,6.7,10.4,1.8,tidak,-,90
+Gado-Gado,Sayur,"bahan sambal, bawang putih, cabai merah, cabai rawit, gula merah, kacang panjang, kacang tanah, kecap manis, kentang, kubis, labu lalap, tahu, tauge, telur, tempe, wortel",pedas manis gurih,602,29.4,28.5,63.2,ya,kacang;telur;kedelai,45
+Patin Masak Batu'Up Banjar,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, ikan patin, jahe, kemiri, ketumbar, kunyit, serai, tomat",pedas asam gurih,181,18.6,9.5,5.5,tidak,ikan,65
+Hintalu Masak Habang Telur Bumbu Banjar,Gulai & Semur,"asam jawa, bawang merah, bawang putih, cabai merah, gula, gula merah, jahe, kencur, telur",pedas manis asam,83,1.5,1.0,17.0,ya,telur,45
+Mie Jawa,Mie,"bawang merah, bawang putih, cabai rawit, daun bawang, telur",pedas,114,7.2,5.2,8.9,ya,telur,20
+Sate Ayam Maranggi,Sate,"asam jawa, ayam, bawang merah, bawang putih, gula merah, kecap manis, ketumbar, lengkuas, merica",pedas manis asam,262,13.0,15.2,18.2,tidak,kedelai,55
+Telor Ceplok Balado,Telur,"bawang merah, bawang putih, cabai merah, kemiri, telur",pedas gurih,144,4.2,10.9,7.3,ya,telur,45
+Sate Ayam Madura,Sate,"ayam, bawang merah, bawang putih, cabai merah, gula merah, kacang tanah, kecap manis, kemiri, merica",pedas manis gurih,282,16.7,23.5,2.2,tidak,kacang;kedelai,60
+Pindang Keranjang Masak Merah,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula merah, pindang keranjang, terasi",pedas manis asam,425,50.4,21.6,4.7,tidak,udang,20
+Balado Telur Dan Ikan Teri,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, ikan teri, kecap manis, telur, terasi, tomat",pedas manis asam,85,4.5,1.9,12.5,tidak,telur;udang;ikan;kedelai,25
+Pindang Ikan Patin Satset,Sup,"bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, ikan patin, jahe, kunyit, tomat",pedas asam segar,107,11.0,4.2,6.5,tidak,ikan,30
+Sate Ayam,Sate,"ayam, bawang merah, bawang putih, cabai merah, kecap manis, ketumbar, lengkuas, merica",pedas manis,64,3.3,5.0,1.4,tidak,kedelai,75
+Garang Asem Ayam,Gulai & Semur,"ayam, bawang merah, bawang putih, belimbing wuluh, cabai hijau, cabai rawit, daun jeruk, daun pisang, daun salam, gula, jahe, jeruk nipis, kemiri, lengkuas, merica, santan, serai, tomat",pedas manis asam,263,12.4,19.8,9.4,tidak,-,60
+Pindang Tongkol Masak Bumbu Rujak,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan pindang tongkol, jahe, kecap manis, kemiri, lengkuas, santan, terasi",pedas manis gurih,752,46.7,25.8,107.7,tidak,udang;ikan;kedelai,60
+Telur Rebus Masak Sambal Kecap,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, jahe, kecap manis, saus tomat, telur",pedas manis asam,238,12.7,16.1,10.0,ya,telur;kedelai,20
+Tempe Masak Semur,Gulai & Semur,"bawang merah, bawang putih, bili pala, cengkeh, daun jeruk, daun salam, kecap manis, merica, saus tomat, serai, tempe",pedas manis asam,493,23.4,37.0,21.7,ya,kedelai,30
+Telor Masak Woku,Telur,"bawang merah, bawang putih, cabai merah, daun bawang, daun jeruk, daun salam, gula, jahe, kemangi, kemiri, kunyit, lengkuas, serai, telur, tomat",pedas manis asam,109,4.0,6.8,8.5,ya,telur,50
+Nasi Liwet Sunda,Nasi,"beras, cabai rawit, daun salam, serai",pedas,304,4.2,14.4,40.2,ya,-,20
+Sate Kerang Masak Pedas,Sate,"bawang merah, bawang putih, cabai rawit, daun salam, jahe, kecap manis, kerang, ketumbar, lengkuas, merica, santan, serai",pedas manis gurih,437,9.2,36.6,24.4,tidak,kedelai;kerang,30
+Nasi Kuning Telur Masak Habang,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, ikan bandeng, telur",pedas manis,537,52.5,33.5,6.2,tidak,telur;ikan,45
+Seafood Masak Saus Padang,Seafood,"bawang bombay, bawang merah, bawang putih, cabai merah, cumi, gula, jagung manis, kecap manis, kemiri, kepiting, margarin, saus tomat, udang",pedas manis asam,215,16.6,9.0,16.3,tidak,udang;kedelai;kerang,60
+Ikan Pindang Tongkol Masak Cabe,Sup,"bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, gula, ikan tongkol, saus tiram, tomat",pedas manis asam,138,17.5,1.9,12.7,tidak,ikan;kerang,30
+Pindang Ikan Tongkol Masak Santan,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, ikan pindang tongkol, lengkuas, santan, tahu, tomat",pedas manis asam,619,24.7,48.9,24.2,tidak,ikan;kedelai,30
+Ikan Pindang Masak Pedas,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula merah, ikan pindang, tomat",pedas manis asam,94,3.5,1.3,17.1,tidak,ikan,30
+Ayam Sambal Rumah Makan,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, jahe, kemiri, serai, tomat",pedas asam gurih,286,16.6,23.7,1.6,tidak,-,60
+Bandeng Masak Woku,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun pandan, daun salam, gula, ikan bandeng, jahe, jeruk nipis, kemangi, kemiri, kunyit, merica, serah, tomat",pedas manis asam,331,26.8,18.4,15.8,tidak,ikan,30
+Ayam Masak Kuah Rendang,Sup,"ayam, daun jeruk, gula, kelapa, merica, santan",pedas manis gurih,621,18.4,61.0,7.0,tidak,-,45
+Ayam Masak Woku,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun pandan, jahe, kemangi, kemiri, kunyit, serai, tomat",pedas asam gurih,202,10.1,13.8,9.9,tidak,-,60
+Ikan Asap Masak Belamak Banjar,Seafood,"bawang merah, bawang putih, cabai merah, gula, ikan asap, jintan, ketumbar, kunyit, santan",pedas manis gurih,217,4.8,14.7,18.8,tidak,ikan,45
+Balado Udang Rumah Makan Padang,Seafood,"bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, jeruk nipis, kentang, lengkuas, petai, serai, udang",pedas manis asam,34,7.1,0.1,0.7,tidak,udang,30
+Pindang Tongkol Masak Tomat Berkuah,Sup,"bawang merah, bawang putih, gula, ikan pindang tongkol, merica, tomat",pedas manis asam,206,15.1,9.4,16.6,tidak,ikan,30
+Masak Karih Banjar,Gulai & Semur,"adas manis, asam jawa, ayam, bawang merah, bawang putih, cengkeh, daun jeruk, daun salam, gula, gula merah, jahe, jintan, kapulaga, kayumanis, kelapa, kemiri, kencur, ketumbar, kunyit, pala, pekak bunga lawang bunga sisir, serai",pedas manis asam,238,10.9,17.1,10.4,tidak,-,60
+Tahu Bakso Bakar,Sup,"bakso, kecap manis, saus tomat, tahu",manis asam,58,4.8,4.2,1.2,tidak,kedelai;gluten,55
+Sate Ayam Kuah Kacang,Sate,"asam jawa, ayam, bawang merah, bawang putih, daun jeruk, gula, gula merah, kacang tanah, kemiri, tepung beras",manis asam gurih,358,16.1,23.0,23.3,tidak,kacang,40
+Tahu Isi Bakso Topping,Sup,"bakso, keju lembaran, sambal, sosis, tahu, telur",gurih,230,19.4,17.0,5.0,tidak,susu;telur;kedelai;gluten,50
+Bakso Ayam Udang,Sup,"ayam, bakso, bawang putih, daun bawang, jamur, merica, saus tiram, seledri, soun, telur, udang, wortel",pedas gurih,257,13.9,17.5,11.4,tidak,telur;udang;gluten;kerang,45
+Dada Ayam Masak Saus Sambal,Ayam,"ayam, bawang bombay, bawang putih, gula, kecap asin, kecap manis, merica, saus tiram, saus tomat, tempe, tepung maizena",pedas manis asam,251,13.4,21.6,0.9,tidak,kedelai;kerang,90
+Soto Ayam,Sup,"acar, ayam, bawang merah, bawang putih, bihun, cengkeh, daun bawang, daun jeruk, daun salam, emping opak kerupuk udang, gula, jahe, kemiri, ketumbar, kubis, kunyit, merica, perkedel kentang, sambel, serai, tauge, telur",pedas manis gurih,290,17.7,24.3,0.3,tidak,telur;udang;gluten,60
+Soto,Sup,"ayam, bawang merah, bawang putih, bihun jagung, daun bawang, daun jeruk, daun salam, gula, kapulaga, kemiri, ketumbar, kobis, kunyit, merica, pala, serai, tauge, tomat, wortel",pedas manis asam,144,8.8,12.1,0.0,tidak,gluten,42
+Soto Ayam Suwir,Sup,"ayam, bawang merah, bawang putih, daun bawang, daun salam, kemiri yg sdh di, kubis, kunyit, merica, seledri, serai, tauge",pedas gurih,104,6.3,8.7,0.0,tidak,-,60
+Soto Kuah Bening,Sup,"ayam, bawang merah, bawang putih, bihun jagung, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, gula, jahe, kecap manis, kemiri, ketumbar, kubis, kunyit, lengkuas, merica, seledri, serai, tauge",pedas manis gurih,292,10.3,21.7,13.9,tidak,kedelai;gluten,60
+Terong Teri Masak Sambal,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, teri, terong",pedas manis,113,4.1,1.0,21.7,tidak,ikan,45
+Semur Ayam Kentang,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kecap manis, kemiri, kentang, merica, serai",pedas manis gurih,346,15.3,24.1,17.6,tidak,kedelai,60
+Sate Jamur Kecap,Sate,"bawang merah, bawang putih, cabai rawit, jamur, kecap manis, ketumbar, margarin, tomat",pedas manis asam,30,1.9,0.1,5.5,ya,kedelai,35
+Semur Jengkol Manis Pedas,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun salam, jengkol, kecap manis, kemiri, ketumbar, lengkuas, merica",pedas manis gurih,184,5.2,0.3,38.9,ya,kedelai,30
+Nasi Goreng Banjar,Nasi,"bawang merah, bawang putih, beras, buncis, daun bawang, kecap manis, kubis, saus tomat, wortel",manis asam,150,1.7,14.2,5.0,ya,kedelai,30
+Gulai Kepala Kakap,Gulai & Semur,"bawang merah, bawang putih, bunga lawang, cabai hijau, cabai merah, daun jeruk, daun salam, gula, ikan kakap, jahe, kacang panjang, kemiri, kubis, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,513,34.2,29.1,29.9,tidak,ikan,50
+Telur Balado Saus Tiram,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, lengkuas, saus tiram, telur, tomat",pedas manis asam,155,11.8,9.9,4.0,tidak,telur;kerang,30
+Semur Tahu,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula, jahe, jintan, kapulaga, kecap manis, kemiri, ketumbar, merica, tahu",pedas manis gurih,430,24.9,27.8,25.9,ya,kedelai,45
+Soto Banjar Kuah Susu,Sup,"ayam, bawang bombay, bawang merah, bawang putih, bungkalawang, cengkeh, daging sapi, daun bawang, jahe, jeruk nipis, kapulaga, kayumanis, ketupat lontong, merica, pala, perkedel kentang, suun yg sudah direndam air, telur",pedas asam,396,22.5,29.7,9.6,tidak,telur,45
+Rendang Daging Telur Susu Evaporasi,Daging,"bawang merah, bawang putih, cabai merah, daging sapi, daun jeruk, gula merah, jahe, kelapa, kemiri, ketumbar, kunyit, lengkuas, serai, telur",pedas manis gurih,1006,28.9,56.3,95.6,tidak,telur,90
+Tumis Sate,Sate,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, gula, kecap manis, merica, sawi, tempe",pedas manis,201,20.8,8.8,13.5,ya,kedelai,30
+Rica-Rica Bebek,Ayam,"bawang merah, bawang putih, bebek, cabai merah, cabai rawit, daun jeruk, daun salam, gula merah, jahe, kemiri, kunyit, lengkuas, merica, serai, tole",pedas manis gurih,813,22.6,36.4,99.9,tidak,-,120
+Nasi Kuning,Nasi,"bawang merah, bawang putih, beras, bihun jagung, daun bawang, daun salam, kecap manis, kemiri, merica, santan, serai",pedas manis gurih,617,10.3,9.0,124.1,ya,kedelai;gluten,120
+Sate Jamur Tiram Bumbu Kecap,Sate,"bawang merah, bawang putih, jamur, kacang tanah, kecap manis",manis gurih,76,4.2,2.3,10.3,ya,kacang;kedelai,60
+Semur Telur Tahu Kentang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun salam, gula, kecap manis, kentang, merica, tahu, telur",pedas manis,85,4.5,3.0,10.9,ya,telur;kedelai,50
+Steam Ikan Kembung Sambel Kemangi,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan kembung, jahe, kemangi, kemiri, lengkuas, serai, tomat",pedas manis asam,188,6.3,11.3,16.3,tidak,ikan,30
+Sate Garo Belanga Ayam Manado,Sate,"ayam, bawang merah, bawang putih, cengkeh, daun jeruk, daun salam, gula, jahe, jintan, kacang tanah, kecap manis, kemiri, ketumbar, serai",pedas manis gurih,516,22.2,36.0,27.7,tidak,kacang;kedelai,30
+Semur Soun Telur Puyuh,Mie,"bawang merah, bawang putih, kecap manis, kentang, merica, soun, telur",pedas manis,177,3.1,0.4,40.9,ya,telur;kedelai,20
+Semur Ayam Kecap,Gulai & Semur,"ayam, bawang merah, bawang putih, daun salam, gula merah, jahe, kecap manis, kemiri, kentang, lengkuas, merica",pedas manis gurih,384,14.9,27.6,19.2,tidak,kedelai,40
+Gulai Lompong Dan Teri,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun lompong, daun salam, ikan teri, jahe, kemiri, kencur, ketumbar, kunyit, lengkuas, merica, santan, serai, terasi, tomat",pedas asam gurih,757,19.6,69.4,17.5,tidak,udang;ikan,30
+Semur Ayam Dan Kentang,Gulai & Semur,"ayam, bawang merah, bawang putih, gula, kecap manis, kemiri, kentang, ketumbar, merica",pedas manis gurih,208,11.7,14.6,7.6,tidak,kedelai,40
+Kering Kentang Balado,Sayur,"asam jawa, bawang putih, cabai merah, gula, kentang",pedas manis asam,94,3.0,0.3,20.7,ya,-,55
+Bubur Ayam Rica-Rica,Nasi,"ayam, bawang merah, bawang putih, beras, cabai merah, daun jeruk, daun salam, gula merah, jahe, kecap manis, kemiri, kerupuk, kunyit, lengkuas, merica, seledri, serai, telur, tomat",pedas manis asam,587,26.7,33.5,45.2,tidak,telur;kedelai,60
+Bakso Tanpa Tepung,Sup,"ayam, bawang merah, bawang putih, daun bawang, gula, jagung manis, merica, telur, wortel",pedas manis,109,6.2,7.9,3.6,tidak,telur,40
+Pepes Ayam Tahu,Ayam,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, kemangi, ketumbar, kunyit, merica, tahu, tomat",pedas asam segar,110,7.1,8.0,3.5,tidak,kedelai,50
+Gulai Tempe Tahu Kacang Panjang,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun salam, gula, kacang panjang, kunyit, lengkuas, santan, tahu, tempe",pedas manis gurih,285,8.2,27.0,6.3,ya,kedelai,30
+Pepes Ayam,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun pisang, daun salam, jahe, kemangi, kemiri, ketumbar, kunyit, merica, serai",pedas gurih segar,193,8.9,16.4,2.5,tidak,-,45
+Sup Bakso Ikan Kriwil,Sup,"bawang putih, daun bawang, daun sup, ikan tongkol, jahe, merica, telur, tepung tapioka, tepung terigu, wortel",pedas,84,7.0,1.4,11.0,tidak,telur;ikan;gluten,55
+Semur Daging Jagung Creamy,Gulai & Semur,"bawang bombay, bawang merah, bawang putih, beras, coconut oil, daging sapi, daun jeruk, daun salam, evoo, jagung, labu siam, lengkuas, pre, santan, serai, tahu, telur, tomat",asam gurih segar,600,25.0,35.1,51.4,tidak,telur;kedelai,45
+Pepes Tahu Jamur,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, jahe, jamur, merica, tahu",pedas,228,14.0,10.0,23.4,ya,kedelai,45
+Bubur Lemu,Nasi,"bawang merah, bawang putih, beras, cabai merah, daun kenikir, daun salam, gula merah, kacang panjang, kacang tolo, krecek kerupuk kulit, lengkuas, santan, tahu, tauge",pedas manis gurih,1000,17.6,75.6,74.8,tidak,kedelai,60
+Pempek Dos Ebi,Seafood,"asam jawa, bawang putih, cabai hijau, ebi, gula, gula merah, merica, telur, tepung beras, tepung tapioka, tepung terigu",pedas manis asam,283,2.5,1.4,64.8,tidak,telur;udang;gluten,120
+Kentang Pete Balado,Sayur,"bawang merah, bawang putih, cabai merah, daun salam, gula, kemiri, kentang, lengkuas",pedas manis gurih,66,2.2,0.2,14.3,ya,-,55
+Gulai Tahu Kacang Panjang,Gulai & Semur,"asam kandis, bawang merah, bawang putih, cabai merah, daun salam, jahe, jeruk nipis, kacang panjang, kunyit, lengkuas, santan, tahu",pedas asam gurih,427,10.4,39.0,15.8,ya,kedelai,30
+Bolu Karamel Atau Sarang Semut,Dessert,"gula, margarine, susu manis putih cokelat, telur, tepung tapioka, tepung terigu, vanilli",manis,72,1.2,1.0,14.1,ya,susu;telur;gluten,75
+Balado Udang Creamy,Seafood,"bawang merah, bawang putih, creamer, gula, saus tiram, saus tomat, udang",manis asam gurih,71,11.5,0.2,5.3,tidak,udang;kerang,30
+Gulai Labu Siam,Gulai & Semur,"almond, bawang putih, buncis, cabai merah, daun jeruk, daun salam, gula, jahe, kemiri, kunyit, labu siam, lengkuas, paprika merah, santan, serai, shallot",pedas manis gurih,203,4.4,15.2,15.1,ya,-,35
+Ayam Kentang Balado,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, kentang, merica, tomat",pedas asam,221,12.3,14.8,10.0,tidak,-,55
+Sambal Goreng Kentang Ati Ampela,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemiri, kencur, kentang, lengkuas, petai, serai",pedas manis gurih,908,11.9,79.6,40.5,tidak,-,60
+Tumis Sayur Bakso Saus Tiram,Sup,"bakso, bawang merah, bawang putih, cabai hijau, cabai merah, gula, jagung, saus tiram, sawi putih, tipis, wortel",pedas manis gurih,47,0.4,3.8,3.1,tidak,gluten;kerang,25
+Pastel Tutup Labu Kuning,Dessert,"ayam, bahan isian, bawang bombay, bawang putih, butter, kentang, labu kuning, merica, saus tomat, susu, wortel",manis pedas asam,72,2.7,1.6,12.0,tidak,susu,30
+Soto Ayam Bangkong Semarang,Sup,"ayam, bawang merah, bawang putih, biphun, cabai rawit, daun bawang, daun jeruk, daun salam, gula, jahe, jeruk nipis, kemiri, ketumbar, kubis, kunyit, lengkuas, merica, pala, perkedel kentang, seledri, serai, tauge, tempe, tomat",pedas manis asam,299,17.7,20.9,11.2,tidak,kedelai,90
+Gulai Udang Kacang Panjang Dumai Riau,Gulai & Semur,"bawang merah, bawang putih, bunga bintang, cabai rawit, daun jeruk, daun salam, gula, jahe, kacang panjang, kemiri, kunyit, lengkuas, santan, tahu, tomat, udang",pedas manis asam,31,7.1,0.1,0.0,tidak,udang;kedelai,30
+Lapis Jongkong Surabaya,Dessert,"abu merang, charcoal, daun pandan, daun suji, gula, kelapa, santan, tepung beras, tepung tapioka",manis gurih,712,6.8,54.9,55.4,ya,-,180
+Kepiting Saus Padang,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jagung manis, kemiri, kepiting, maizenah, saus tiram, saus tomat, serai, telur, udang",pedas manis asam,209,10.5,14.8,8.0,tidak,telur;udang;kerang,60
+Soto Ayam Bangkok Semarang,Sup,"ayam, bawang merah, bawang putih, daun jeruk, gubis, jahe, jeruk nipis, kemiri, ketumbar, kunyit, lengkuas, pala, penguat rasa, seledri, serai, soun",pedas asam gurih,98,4.7,8.6,0.7,tidak,-,60
+Garang Asem Tomat Merah,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai rawit, daun bawang, daun salam, jahe, lengkuas, serai, tomat",pedas asam,354,20.2,24.6,14.3,tidak,-,60
+Sambal Goreng Udang Tahu Kuning,Seafood,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula merah, tahu, tomat, udang",pedas manis asam,110,16.3,0.9,9.2,tidak,udang;kedelai,60
+Pempek Dos Pistel Labu Siam,Seafood,"bawang merah, bawang putih, cabai rawit, labu siam, merica, telur, tepung tapioka, tepung terigu",pedas,69,0.8,1.4,13.2,ya,telur;gluten,60
+Ayam Sambal Bajak,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula merah, merica, saus tiram, tepung tapioka, terasi",pedas manis gurih,461,24.2,26.1,32.3,tidak,udang;kerang,60
+Pindang Ikan Asinan Daska,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, lengkuas, tomat",pedas asam,50,2.0,0.8,9.2,ya,-,40
+Udang Sambal Goreng Terasi,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, gula merah, terasi, tomat, udang",pedas manis asam,260,50.3,1.0,10.2,tidak,udang,20
+Kue Lumpang Labu Kuning,Dessert,"gula, kelapa, labu kuning, tepung beras rosebrand, tepung maizena rosebrand",manis,57,0.3,0.1,13.1,ya,-,50
+Bolu Caramel,Dessert,"butter, gula, manis, sejumput garam, telur, tepung tapioka, tepung terigu",manis,110,2.5,2.2,18.9,ya,susu;telur;gluten,90
+Sop Bakso Tahu Bening,Sup,"bakso, bawang putih, daun bawang, kentang, kubis, seledri, tahu, wortel",gurih,115,6.7,4.3,14.1,tidak,kedelai;gluten,20
+Gulai Telur Tahu,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, kacang panjang, ketumbar, kunyit, lengkuas, merica, santan, serai, tahu, telur",pedas gurih segar,93,4.9,4.8,8.5,ya,telur;kedelai,50
+Rebus Tongkol Bumbu Gulai,Gulai & Semur,"asam jawa, bawang merah, bawang putih, daun jeruk, daun salam, ikan tongkol, jahe, kemiri, kunyit, lengkuas, rimbang, serai",pedas asam gurih,294,24.8,12.4,21.3,tidak,ikan,60
+Balado Telur,Telur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, gula merah, kentang, merica, serai, telur, tomat",pedas manis asam,204,12.0,8.4,19.9,ya,telur,60
+Ikan Goreng Sambal Kecap,Seafood,"bawang merah, bawang putih, cabai rawit, ikan teri, kecap manis, tomat",pedas manis asam,56,7.7,1.1,3.1,tidak,ikan;kedelai,30
+Balado Tongkol,Seafood,"asam jawa, bawang merah, bawang putih, cabai merah, daun salam, gula, jahe, merica, tongkol",pedas manis asam,125,14.7,1.9,12.7,tidak,ikan,30
+Balado Telur Terong,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, merica, serai, telur, terong ungu, tomat",pedas manis asam,186,9.3,6.0,23.3,ya,telur,30
+Semur Jengkol Pedas,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daging sapi, daun salam, gula, jengkol, kecap manis, lengkuas, merica, pala, serai",pedas manis,829,9.8,75.5,30.2,tidak,kedelai,25
+Sate Ayam Bumbu Bali,Sate,"ayam, bawang putih, cabai merah, cabai rawit, gula merah, kemiri, ketumbar, margarin, merica, saus tomat",pedas manis asam,758,18.2,69.1,17.5,tidak,-,45
+Rica-Rica Ayam Tahu,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, jahe, kemangi, kunyit, lengkuas, serai, tahu",pedas manis segar,1226,20.1,116.5,29.6,tidak,kedelai,60
+Pepes Tahu Bening,Sup,"bawang merah, bawang putih, cabai merah, daun pisang, daun salam, gula, kemangi, serai, tahu, telur",pedas manis segar,86,6.7,5.6,3.6,ya,telur;kedelai,40
+Pindang Ikan Patin,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, ikan patin, jahe, jeruk nipis, kemangi, kemiri, ketumbar, lengkuas, serai, tomat",pedas asam gurih,604,49.6,34.4,24.7,tidak,ikan,45
+Pempek Ikan Teri,Seafood,"bawang putih, merica, telur, tepung tapioka, tepung terigu, teri medan",pedas,784,15.4,11.1,154.0,tidak,telur;ikan;gluten,55
+Tongseng Ayam Tanpa Santan,Gulai & Semur,"ayam, b merah, b putih, cabai merah, gula, jahe, kunyit, merica, saus tiram, sawi, serai, tomat, wortel",pedas manis asam,226,9.7,18.9,5.2,tidak,kerang,60
+Nasi Kuning Labu,Nasi,"bawang merah, bawang putih, beras, daun jeruk, daun salam, jahe, kemiri, labu kuning, lengkuas, santan, serai",pedas gurih segar,485,11.4,22.1,61.3,ya,-,60
+Udang Balado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, lengkuas, petai, tomat, udang",pedas manis asam,37,4.1,0.5,4.1,tidak,udang,30
+Gulai Telur Daun Mangkokan,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun mangkokan, santan, telur",pedas gurih,86,6.9,6.0,0.4,ya,telur,60
+Balado Kentang Dan Pete,Sayur,"bawang merah, bawang putih, cabai merah, gula, kentang, petai",pedas manis,141,5.0,0.5,30.3,ya,-,30
+Kue Jongkong,Dessert,"daun pandan, gula merah, santan, tepung beras, tepung tapioka",manis gurih,915,9.9,80.1,52.6,ya,-,30
+Balado Hijau Kentang Telur,Telur,"bawang merah, bawang putih, cabai hijau, cabai rawit, gula, kentang, telur",pedas manis,74,3.2,1.4,12.2,ya,telur,35
+Oseng Buncis Bakso,Sup,"bakso, bawang putih, buncis, cabai hijau, cabai merah, saus tiram",pedas gurih,129,0.4,13.7,1.4,tidak,gluten;kerang,30
+Ayam Rica-Rica Kemangi,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemangi, kemiri, kunyit, lengkuas, merica, serai",pedas manis gurih,173,10.6,14.5,0.0,tidak,-,45
+Balado Telur Puyuh,Ayam,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, kemiri, kentang, petai, serai, telur",pedas manis gurih,135,4.4,5.3,18.2,ya,telur,45
+Makaroni Sambal Daun Jeruk,Mie,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, gula, makaroni, merica, telur",pedas manis segar,278,11.1,5.4,45.7,ya,telur;gluten,30
+Gulai Ikan Patin Pakis Riau,Gulai & Semur,"asam kandis, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun pakis, gula, ikan patin, kemiri, kunyit, lengkuas, merica, santan, serai",pedas manis asam,509,28.4,38.2,16.6,tidak,ikan,45
+Spaghetti Tuna Sambal Embe,Mie,"bawang merah, bawang putih, cabai rawit, gula, jeruk nipis, oregano, sambal embe, spaghetti, terasi, tuna",pedas manis asam,414,21.0,6.0,69.0,tidak,udang;ikan;gluten,15
+Penne Saus Tongkol Suwir Asam Padeh,Seafood,"asam kandis, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, ikan tongkol, jahe, jeruk nipis, kunyit, penne, serai, tepung maizena air",pedas manis asam,231,27.4,5.9,17.2,tidak,ikan,60
+Spaghetti Bumbu Rendang,Mie,"bawang bombay, bawang putih, daging sapi, daun bawang, kobe bumbu aduk bumbu rendang, merica, santan, spaghetti",pedas gurih,184,3.8,14.1,11.5,tidak,gluten,15
+Sayur Lodeh Merah,Sup,"asam jawa, bawang merah, bawang putih, daun salam, gula merah, kemiri, ketumbar, lengkuas, santan, tempe, terasi, terong, wortel",manis asam gurih,76,0.9,5.8,6.1,tidak,udang;kedelai,35
+Sambal Goreng Teri Medan,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, terasi, teri medan",pedas manis gurih,87,3.1,1.0,16.3,tidak,udang;ikan,30
+Balado Tempe Tahu,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, papan tempe, serai, tahu, tomat",pedas manis asam,644,51.6,43.4,26.3,ya,kedelai,30
+Spaghetti Goreng Bakso,Mie,"bakso, gula, saus tiram, spaghetti",manis gurih,239,9.3,10.0,28.2,tidak,gluten;kerang,25
+Nasi Bayam Sambal Brambang Asem,Nasi,"asam jawa, bahan omelet gulung, bahan tumis hijau, bawang merah, bawang putih, beras, daun bayam, daun jeruk, gula, merica, tepung bumbu serbaguna, wortel",pedas manis asam,251,5.0,2.5,52.0,ya,-,60
+Opor Ayam,Gulai & Semur,"ayam, bawang bombay, bawang merah, bawang putih, cengkeh, daun jeruk, daun salam, gula merah, jahe, jintan, kemiri, lengkuas, merica, pala, santan, serai, telur",pedas manis gurih,710,33.1,54.8,23.0,tidak,telur,120
+Macaroni Telur Sambal Kacang,Telur,"bawang merah, cabai rawit, kacang tanah, macaroni, merica, telur",pedas gurih,98,6.7,5.3,5.4,ya,kacang;telur,20
+Oseng Udang Tempe Balado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, gula, merica, serai, tempe, tomat, udang",pedas manis asam,77,17.9,0.2,0.1,tidak,udang;kedelai,30
+Pempek Dos Udang Rebon,Seafood,"asam jawa, bawang putih, cabai rawit, gula merah, merica, telur, tepung beras, tepung tapioka, tepung terigu, timun, udang rebon",pedas manis asam,104,2.1,1.6,20.1,tidak,telur;udang;gluten,30
+Gulai Kacang Panjang,Gulai & Semur,"asam jawa, bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, jeruk nipis, kacang panjang, kemiri, kunyit, santan, serai, tahu, tempe, tomat, udang",pedas manis asam,70,2.0,5.6,4.0,tidak,udang;kedelai,30
+Gulai Ikan Kakap,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan kakap, jahe, jeruk nipis, kemiri, kunyit, lengkuas, merica, santan, serai, tomat",pedas manis asam,648,50.0,38.0,29.7,tidak,ikan,30
+Ayam Betutu Bali,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, jahe, kemiri, kencur, ketumbar, kunyit, lengkuas, merica, pala, serai, terasi",pedas manis gurih,406,18.3,29.7,16.3,tidak,udang,60
+Ayam Rica-Rica Pedas Manis,Ayam,"ayam, bawang merah, bawang putih, belimbing wuluh, cabai merah, cabai rawit, daun bawang, daun salam, gula, kemiri, lengkuas, saus tiram, serai",pedas manis asam,216,12.0,16.8,4.4,tidak,kerang,60
+Soto Medan,Sup,"ayam, bawang merah, bihun jagung, jeruk nipis, kacang tanah, santan, seledri, tahu, tauge, tomat",asam gurih,1234,29.2,62.5,149.2,tidak,kacang;kedelai;gluten,50
+Pepes Pencit Tongkol,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun pisang, daun salam, gula, jahe, kemiri, kencur, ketumbar, kunyit, mangga, terasi, tongkol",pedas manis asam,281,21.1,9.8,27.9,tidak,udang;ikan,45
+Asam Padeh Ikan Tongkol,Seafood,"asam kandis, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, ikan tongkol, jahe, kunyit, serai",pedas manis asam,322,36.2,4.7,34.2,tidak,ikan,45
+Pindang Serani,Sup,"bawang merah, bawang putih, daun jeruk, daun salam, gula, ikan kakap, jahe, kemangi, kunyit, lengkuas, merica, serai, tomat",pedas manis asam,322,70.0,2.5,0.0,tidak,ikan,30
+Pindang Patin,Sup,"bawang merah, bawang putih, belimbing wuluh, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, gula, ikan patin, jahe, jeruk nipis, kemangi, kemiri, kunyit, lengkuas, nanas, serai, tomat",pedas manis asam,633,32.8,42.1,34.5,tidak,ikan,30
+Mie Ayam Baso,Mie,"ayam, bawang merah, bawang putih, kecap asin, kecap manis, merica",pedas manis gurih,229,14.0,18.3,2.0,tidak,kedelai,60
+Spaghetti Goreng Jawa,Mie,"bawang bombay, bawang merah, bawang putih, brokoli, cabai merah, cabai rawit, ebi, gula merah, irisan tomat, kecap asin, kecap manis, merica, pakcoy, saus tiram, saus tomat, spaghetti, telur, wortel",pedas manis asam,100,5.9,1.5,15.5,tidak,telur;udang;kedelai;gluten;kerang,45
+Ayam Rica-Rica,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, jahe, kecap manis, kemiri, ketumbar, kunyit, lengkuas, merica, serai",pedas manis gurih,704,33.5,54.4,20.5,tidak,kedelai,50
+Pastel Tutup,Dessert,"bawang bombay, bawang putih, jagung pipil, jamur, keju, kentang, makaroni spiral, mentega, merica, pala, soun, susu, telur, wortel",manis pedas gurih,275,5.7,21.3,15.6,ya,susu;telur;gluten,60
+Spaghetti Bakso Telur,Mie,"bakso, bawang merah, bawang putih, cabai merah, daun bawang, gula, kencur, oregano, parsley, spaghetti, telur",pedas manis,109,6.1,2.5,15.2,tidak,telur;gluten,60
+Spaghetti Bakso Keju,Mie,"bakso, bawang merah, bawang putih, cabai hijau, kemiri, kerupuk, pakcoy, saus tomat, spaghetti",pedas asam gurih,119,5.8,2.9,17.5,tidak,gluten,40
+Spaghetti Salmon Sambal Hijau,Mie,"bahan sambal hijau, bawang merah, bawang putih, cabai hijau, cabai rawit, gula, salmon panggang hingga, spaghetti, tomat",pedas manis asam,85,3.7,1.1,15.1,tidak,ikan;gluten,60
+Tahu Tek Tek,Tahu & Tempe,"bawang merah, bawang putih, cabai rawit, gula merah, kacang tanah, kecap manis, petis rujak, saus tomat, seledri, tahu, tauge",pedas manis asam,292,14.7,16.2,26.2,ya,kacang;kedelai,60
+Nasi Bakar Tongkol Suwir,Nasi,"ayam, bawang merah, bawang putih, beras, daun, santan",gurih,698,13.4,13.8,131.4,tidak,-,75
+Spaghetti Rica-Rica,Mie,"bawang merah, bawang putih, cabai merah, cabai rawit, daging tongkol, daun jeruk, gula, jeruk nipis, serai, spaghetti, tomat",pedas manis asam,239,11.3,6.1,34.7,tidak,ikan;gluten,30
+Balado Udang Campur,Seafood,"asam jawa, bawang merah, cabai merah, daun jeruk, lengkuas, petai, rimbang, telur, tomat, udang",pedas asam segar,117,16.5,0.8,10.8,tidak,telur;udang,20
+Pindang Ikan,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan kakap, kunyit, lengkuas, serai, tepung nanas, terasi",pedas manis asam,85,3.0,0.9,16.1,tidak,udang;ikan,30
+Pepes Tahu Daun Kunyit,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, daun bawang, kemangi, kunyit, tahu, wortel",pedas segar,104,8.4,7.1,3.8,ya,kedelai,60
+Soto Ayam Bening,Sup,"ayam, b merah, b putih, bawang merah, bawang putih, daun jeruk, daun salam, gula, jahe, jeruk nipis, kerumbar, kerupuk, kubis, kunyit, lengkuas, merica, sambal, seledri, serai, soun, tauge, telur, tomat",pedas manis asam,221,13.3,18.2,0.8,tidak,telur,50
+Balado Terong Telur Puyuh,Ayam,"bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, telur, terasi, terong ungu, tomat",pedas manis asam,105,3.2,0.8,21.8,tidak,telur;udang,30
+Ikan Bawal Sambal Jahe,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, ikan bawal, jahe, kemangi, tomat",pedas manis asam,284,40.6,4.5,20.8,tidak,ikan,30
+Balado Ikan Tongkol Petai,Seafood,"bawang merah, bawang putih, cabai merah, daun jeruk, gula merah, ikan tongkol, petai, tomat",pedas manis asam,259,21.1,2.5,38.6,tidak,ikan,35
+Spaghetti Goreng Jawa Pedas,Mie,"ayam, bawang putih, cabai merah, cabai rawit, daun bawang, ebi, kecap manis, kemiri, kubis, merica, saus tiram, seledri, spaghetti, telur, tomat",pedas manis asam,349,15.1,22.3,21.8,tidak,telur;udang;kedelai;gluten;kerang,37
+Gulai Daun Singkong Ayam Cincang,Gulai & Semur,"ayam, daun singkong, fiber creme, jahe, kemiri, kunyit, lengkuas, santan, serai",pedas gurih,128,4.4,12.3,1.2,tidak,-,60
+Kentang Balado,Sayur,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, kentang, merica, terasi, tomat",pedas manis asam,205,7.6,1.4,41.9,tidak,udang,45
+Ayam Woku Manado,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, jahe, kemangi, kemiri, ketumbar, kunyit, merica, serai, stevia, tomat",pedas asam gurih,216,13.2,18.1,0.0,tidak,-,40
+Bihun Goreng Bakso Dan Kol,Mie,"bakso, bawang merah, bawang putih, bihun, cabai rawit, daun bawang, gula, kecap asin, kecap manis, kubis, merica, saus tiram, telur",pedas manis gurih,316,7.2,11.9,45.0,tidak,telur;kedelai;gluten;kerang,30
+Tahu Telur Balado,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, serai, tahu, telur",pedas segar,150,11.3,9.2,6.8,ya,telur;kedelai,45
+Pasta Spaghetti,Mie,"ayam, bawang merah, bawang putih, cabai rawit, daun bawang, daun jeruk, kecap asin, kemiri, pakcoy, saus tiram, spaghetti, telur, wortel",pedas gurih segar,113,4.4,7.2,7.6,tidak,telur;kedelai;gluten;kerang,20
+Gulai Ikan Tongkol Kemangi Tanpa Santan,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, ikan tongkol, jahe, jeruk nipis, kemangi, kencur, kunyit, lengkuas, merica, santan, serai",pedas asam gurih,437,48.0,15.1,28.0,tidak,ikan,20
+Pepes Jamur Tiram Tahu Putih,Seafood,"bawang merah, bawang putih, cabai rawit, daun bawang, daun pisang, daun salam, jamur, serai, tahu, telur",pedas,62,4.5,2.8,5.4,ya,telur;kedelai,45
+Nasi Bakar Ikan Tongkol,Nasi,"bawang merah, bawang putih, beras, bunga lawang, cabai merah, cabai rawit, cengkeh, daun jeruk, daun pandan, daun pisang, daun salam, gula merah, ikan tongkol, kemangi, kemiri, santan, serai",pedas manis gurih,546,34.9,6.3,87.7,tidak,ikan,60
+Ayam Tumis Sambal Nagih,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, gula, kecap manis, kunyit, saus tiram, tomat",pedas manis asam,315,16.9,17.2,23.7,tidak,kedelai;kerang,30
+Lontong Daun Pisang,Nasi,"beras, daun pandan, daun pisang, daun salam",gurih,752,15.0,7.6,156.0,ya,-,150
+Tongkol Kuah Tomat Ijo,Sup,"bawang merah, bawang putih, cabai hijau, daun salam, gula, pindang tongkol, santan, serai, tomat",pedas manis asam,480,8.9,40.6,27.2,tidak,ikan,45
+Spaghetti Rendang,Mie,"bawang bombay, bawang putih, daging sapi, santan, spaghetti",gurih,116,6.0,1.6,19.6,tidak,gluten,60
+Spaghetti Sambal Matah,Mie,"bawang bombay, bawang putih, cabai merah, daun jeruk, gula, jeruk nipis, serai, spaghetti, terasi, udang",pedas manis asam,336,12.1,21.6,24.3,tidak,udang;gluten,40
+Telur Balado Bumbu Instan,Telur,"bawang merah, bawang putih, daun jeruk, daun salam, gula, jahe, lengkoas, serai, telur",pedas manis segar,369,3.7,35.1,11.2,ya,telur,30
+Balado Ikan Mas Cabe Hijau,Seafood,"bawang merah, bawang putih, cabai hijau, cabai merah, ikan lemuru, jahe, jeruk nipis, merica, tomat",pedas asam,659,87.3,13.2,42.9,tidak,ikan,30
+Mie Goreng Bumbu Sambal Hitam Madura,Mie,"bawang putih, daun bawang, kubis, mie instant kuah, sambal hitam madura, telur, wortel",gurih,246,18.0,14.9,9.1,ya,telur;gluten,30
+Telur Pindang Kuah Santan,Sup,"bawang merah, bawang putih, cabai merah, daun salam, gula, santan, serai, telur",pedas manis gurih,815,8.2,86.0,10.0,ya,telur,30
+Telur Tempe Balado,Telur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula merah, kemiri, telur, tempe",pedas manis gurih,418,24.3,26.2,22.2,ya,telur;kedelai,30
+Telur Tahu Tempe Sambal Dabu-Dabu,Telur,"bawang merah, cabai rawit, gula, jeruk nipis, okra, tahu, telur, tempe, tomat",pedas manis asam,391,27.4,21.9,23.6,ya,telur;kedelai,15
+Telur Pindang,Sup,"asam jawa, bawang merah, bawang putih, daun jambu, daun salam, gula, gula merah, kecap manis, ketumbar, lengkuas, telur",manis asam,1429,69.8,56.7,159.7,ya,telur;kedelai,60
+Semur Tahu Kentang Ayam Kecap,Gulai & Semur,"ayam, bawang merah, bawang putih, daun salam, gula, jahe, kecap manis, kemiri, kentang, lengkuas, merica, tahu, telur",pedas manis gurih,574,31.0,37.9,29.3,tidak,telur;kedelai,30
+Tahu Tek,Tahu & Tempe,"bawang merah, bawang putih, cabai merah, cabai rawit, diris, gula merah, kacang tanah, kecambah, merica, petis, saledri, tahu, telur",pedas manis gurih,561,34.1,43.0,19.4,ya,kacang;telur;kedelai,30
+Tongseng Tahu Telur,Gulai & Semur,"bawang merah, bawang putih, belimbing wuluh, cabai rawit, daun bawang, jahe, kecap manis, kemiri, kubis, kunyit, tahu, telur, tomat",pedas manis asam,274,14.6,19.2,13.1,ya,telur;kedelai,60
+Semur Telur Ceplok,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula, kecap manis, lengkuas, merica, telur",pedas manis,74,4.2,2.2,9.4,ya,telur;kedelai,30
+Sate Taichan,Sate,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, gula, merica",pedas manis segar,216,13.2,18.1,0.0,tidak,-,40
+Sop Gulai Ayam Jogja,Sup,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, gula, gula merah, jahe, kecap manis, kemiri, ketumbar, kunyit, lengkuas, merica, serai, tomat",pedas manis asam,374,15.6,29.4,12.3,tidak,kedelai,60
+Sop Gulai Ayam Tahu,Sup,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, gula, gula merah, jahe, kecap manis, kemiri, ketumbar, kunyit, lengkuas, merica, serai, tahu, tomat",pedas manis asam,390,22.9,27.0,16.3,tidak,kedelai,60
+Rica-Rica Ati Ampela Jawa,Ayam,"ati ampela, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula merah, kecap manis, kemiri, kunyit, lengkuas, merica, serai",pedas manis gurih,258,8.0,17.9,16.5,tidak,kedelai,45
+Sambal Goreng Ati Ayam Dan Kentang,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun salam, gula, kemiri, kentang",pedas manis gurih,506,6.9,45.9,18.1,tidak,-,60
+Ayam Garang Asem Tanpa Santan,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, gula, lengkuas, merica, serai, tomat",pedas manis asam,272,16.2,20.9,5.3,tidak,-,30
+Garang Asem Tanpa Santan,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, daun jeruk, daun salam, jahe, lengkuas, merica, serai, tomat",pedas asam segar,90,3.6,1.2,16.7,tidak,-,60
+Opor Kuning,Gulai & Semur,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, jahe, jeruk nipis, kemiri, ketumbar, kunyit, lengkuas, santan, serai",pedas asam gurih,946,45.8,48.2,111.2,tidak,-,30
+Rica-Rica Ayam Kemangi Pedas,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, kemangi, kemiri, ketumbar, kunyit, merica, serai",pedas manis gurih,173,5.3,9.0,17.8,tidak,-,30
+Balado Tempe Telur Puyuh,Ayam,"gula, telur, tempe",manis,290,20.9,18.6,14.0,ya,telur;kedelai,30
+Balado Hati Ampela Ayam,Ayam,"ati ampela, bawang merah, bawang putih, cabai merah, daun salam, jahe, kentang, kunyit, petai",pedas,313,11.2,1.8,65.2,tidak,-,30
+Telur Puyuh Sambal Terong,Ayam,"bawang bombay, bawang putih, cabai merah, gula, telur, terasi, terong, tomat",pedas manis asam,109,4.3,0.9,22.4,tidak,telur;udang,60
+Gulai Ayam Tahu Buncis,Gulai & Semur,"ayam, bawang merah, bawang putih, buncis, cabai rawit, cuka masak, daun jeruk, gula, jahe, jintan, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai, tahu",pedas manis asam,938,29.5,90.9,15.9,tidak,kedelai,45
+Soto Boyolali,Sup,"ayam, bawang merah, bawang putih, daun bawang, daun jeruk, daun salam, jahe, jeruk nipis, kapulaga, kembang lawang, kentang, ketumbar, kubis, merica, seledri, serai, soun, tauge, telur, tomat",pedas asam segar,437,22.5,24.0,33.5,tidak,telur,60
+Ayam Bakar Taliwang,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, jeruk nipis, kemiri, kencur, santan, terasi, tomat",pedas manis asam,582,13.7,43.3,37.9,tidak,udang,90
+Sayur Asem Kangkung Jagung,Sup,"asam jawa, bawang merah, bawang putih, cabai merah, daun salam, gula, jagung manis, kangkung, lengkuas, terasi",pedas manis asam,48,2.3,0.5,9.1,tidak,udang,15
+Rica-Rica Ikan Baung,Seafood,"bawang merah, bawang putih, cabai rawit, daun bawang, daun jeruk, gula, ikan baung, jahe, jeruk nipis, kunyit, serai",pedas manis asam,352,33.7,12.4,26.7,tidak,ikan,25
+Semur Ayam Telur Tempe,Gulai & Semur,"ayam, bawang merah, bawang putih, bunga lawang, kapulaga, kecap manis, kemiri, merica, tahu, tempe",pedas manis gurih,672,39.8,49.3,21.4,tidak,kedelai,45
+Gulai Ayam,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, jintan, kemiri, kentang, ketumbar, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,144,8.8,12.1,0.0,tidak,-,60
+Tahu Tek Surabaya,Tahu & Tempe,"bawang putih, cabai rawit, daun bawang, gula merah, kacang tanah, petis, tahu, telur",pedas manis gurih,1168,73.8,82.1,53.2,ya,kacang;telur;kedelai,10
+Soto Ambengan Surabaya,Sup,"ayam, bawang merah, bawang putih, daun bawang, daun jeruk, daun salam, gula, jahe, kemiri, kerupuk udang, ketumbar, kubis, kunyit, lengkuas, merica, perkedel kentang, serai, soun, telur",pedas manis gurih,173,10.6,14.5,0.0,tidak,telur;udang,60
+Semur Telur,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula merah, kecap manis, kemiri, lengkuas, merica, telur",pedas manis gurih,213,8.2,12.8,16.3,ya,telur;kedelai,60
+Gulai Ayam Fillet Dan Telur,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, jahe, kentang, ketumbar, kunyit, lengkuas, merica, santan, serai, telur",pedas gurih segar,340,17.9,24.3,13.5,tidak,telur,75
+Semur Telur Jakarta,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, cengkeh, daun jeruk, daun salam, gula, jahe, kecap manis, kemiri, ketumbar, kunyit, lengkuas, merica, pala, serai, telur",pedas manis gurih,33,2.3,1.8,1.9,ya,telur;kedelai,30
+Garang Asem,Gulai & Semur,"ayam, bawang merah, bawang putih, belimbing wuluh, cabai merah, cabai rawit, daun jeruk, daun pisang, daun salam, gula, jahe, lengkuas, santan, serai, tomat",pedas manis asam,453,18.4,36.6,16.6,tidak,-,60
+Pelecing Kangkung,Sayur,"bahan sambal, bawang merah, bawang putih, cabai rawit, gula merah, jeruk nipis, kangkung, tauge, tomat",pedas manis asam,51,2.8,0.6,9.8,ya,-,20
+Tongkol Tahu Rica-Rica,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, ikan tongkol, tahu",pedas manis segar,167,14.6,4.5,17.9,tidak,ikan;kedelai,30
+Opor Ayam Telur,Gulai & Semur,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, gula, jahe, kemiri, kunyit, santan, serai, telur",pedas manis gurih,845,30.5,74.0,18.1,tidak,telur,45
+Tahu Sambal Kacang,Tahu & Tempe,"bawang putih, cabai rawit, kacang tanah, kecap manis, tahu",pedas manis gurih,230,14.6,15.6,11.5,ya,kacang;kedelai,20
+Pindang Patin Pegagan,Sup,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun salam, gula, gula merah, ikan patin, jeruk nipis, kecap asin, kemangi, lengkuas, merica, nanas, serai, terasi, tomat",pedas manis asam,422,38.7,14.8,34.4,tidak,udang;ikan;kedelai,60
+Semur Ayam Telur Kecap,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, kecap manis, kemiri, kunyit, lengkuas, merica, pala, serai, telur, tomat",pedas manis asam,145,8.8,12.1,0.3,tidak,telur;kedelai,60
+Balado Telur Ceplok,Telur,"bawang merah, bawang putih, cabai merah, daun salam, gula, kecap manis, merica, telur, tomat",pedas manis asam,136,9.5,7.2,8.5,ya,telur;kedelai,20
+Ayam Bumbu Woku,Ayam,"ayam, bawang merah, cabai merah, daun jeruk, jahe, kemangi, kemiri, kunyit, serai",pedas gurih segar,494,21.1,43.8,4.3,tidak,-,60
+Opor Ayam Tempe Telur,Gulai & Semur,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, gula, jahe, kemiri, kunyit, lengkuas, santan, serai, telur, tempe",pedas manis gurih,592,37.8,41.2,20.3,tidak,telur;kedelai,60
+Pempek Sutra,Seafood,"asam jawa, bawang putih, cabai merah, cabai rawit, daun bawang, gula merah, telur, tepung tapioka",pedas manis asam,139,3.2,1.0,29.1,ya,telur,45
+Nasi Kuning Magicom,Nasi,"beras, daun jeruk, daun salam, margarin, santan, serai",gurih segar,272,5.4,3.0,55.9,ya,-,45
+Pepes Ikan Saluang,Seafood,"asam jawa, cabai hijau, cabai merah, daun limpasu, daun pisang, ikan saluang, jeruk nipis, tomat",pedas asam,161,16.8,5.9,10.6,tidak,ikan,60
+Balado Ikan Kembung Dan Telor,Seafood,"bawang merah, bawang putih, cabai merah, daun salam, gula, ikan kembung, serai, telur",pedas manis,162,9.3,7.0,14.8,tidak,telur;ikan,30
+Pepes Ayam Suwir,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun pisang, jahe, kemiri, ketumbar, kunyit, serai, tomat",pedas asam gurih,346,19.2,27.0,6.8,tidak,-,60
+Balado Ayam Telur Puyuh,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, gula, jahe, kemiri, kunyit, lengkuas, merica, serai, telur",pedas manis gurih,321,11.6,26.2,9.7,tidak,telur,30
+Pepes Ikan Teri Basah,Seafood,"asam jawa, bawang merah, bawang putih, cabai merah, daun bawang, gula, ikan teri basah, kelapa, kemangi, kemiri, kunyit, serai, tomat",pedas manis asam,159,4.8,11.9,8.6,tidak,ikan,60
+Tongseng Tahu Kubis,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, daun jeruk, daun salam, gula, jahe, kemiri, kubis, kunyit, lengkuas, merica, serai, tahu, tomat",pedas manis asam,222,15.8,15.7,8.4,ya,kedelai,35
+Nasi Kuning Jawa,Nasi,"bawang merah, bawang putih, beras, daun salam, jeruk nipis, kemiri, kunyit, santan, serai",asam gurih,527,11.1,8.3,102.1,ya,-,70
+Nasi Uduk Ubi Ungu,Nasi,"beras, daun jeruk, daun salam, santan, serai, ubi ungu",gurih segar,408,7.9,7.2,78.6,ya,-,45
+Semur Ayam,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, daun salam, gula, kecap manis, kemiri, kentang, merica, pala, serai, telur",pedas manis gurih,262,14.2,19.5,7.4,tidak,telur;kedelai,60
+Soto Ayam Segar,Sup,"ayam, bawang merah, bawang putih, bihun yang sdh direbus, cabai rawit, daun bawang, daun jeruk, daun salam, jahe, jeruk nipis, kemiri, ketumbar, kunyit, lengkuas, merica, serai, telur",pedas asam gurih,386,19.0,32.0,5.8,tidak,telur;gluten,30
+Sayur Lodeh Pepaya Muda Dan Tahu,Sup,"bawang merah, bawang putih, cabai merah, kemiri, ketumbar, kunyit, lengkuas, pepaya, santan, tahu",pedas gurih,76,2.4,5.7,4.9,ya,kedelai,52
+Sayur Tempe Telur Bumbu Lodeh,Sup,"bawang merah, bawang putih, cabai rawit, daun salam, gula, lengkuas, santan, telur, tempe",pedas manis gurih,259,16.4,17.4,11.3,ya,telur;kedelai,45
+Tongkol Tahu Balado,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, lengkuas, merica, serai, tahu, telur, terasi, tomat, tongkol",pedas manis asam,1132,146.5,21.4,90.9,tidak,telur;udang;ikan;kedelai,45
+Telur Balado,Telur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, merica, telur, tomat",pedas manis asam,310,2.9,29.4,10.1,ya,telur,60
+Sayur Asem Cirebon,Sup,"asam jawa, bawang merah, bawang putih, bonggol jagung, cabai merah, gula, kacang tanah, labu siam, melinjo, terong ungu, wortel",pedas manis asam,248,11.9,16.4,17.4,ya,kacang,15
+Opor Telur Puyuh,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula, jintan, kemiri, kunyit, lengkuas, santan, serai, telur",manis gurih,130,3.2,10.7,6.6,ya,telur,45
+Balado Terong Telur,Telur,"asam jawa, bawang merah, bawang putih, cabai merah, gula, kecap manis, telur, terong ungu",pedas manis asam,133,9.1,6.7,8.3,ya,telur;kedelai,25
+Terik Tempe Telur,Telur,"bawang merah, bawang putih, daun jeruk, daun salam, gula, kemiri, ketumbar, kunyit, lengkuas, santan, serai, telur, tempe",manis gurih segar,398,20.8,29.5,14.9,ya,telur;kedelai,60
+Udang Kentang Balado Ebi,Seafood,"bawang merah, bawang putih, cabai merah, daun bawang, ebi, gula, kecap asin, kemiri, kentang, lengkuas, saus tiram, serai, udang",pedas manis gurih,210,4.4,15.6,13.9,tidak,udang;kedelai;kerang,45
+Udang Goreng Balado,Seafood,"bawang merah, bawang putih, cabai hijau, cabai merah, daun jeruk, tomat, udang",pedas asam segar,62,14.3,0.1,0.1,tidak,udang,50
+Rendang Ayam Telur Tempe,Ayam,"ayam, bawang merah, bawang putih, bunga lawang, cabai merah, daun jeruk, gula, kemiri, santan, telur, tempe",pedas manis gurih,256,10.3,23.5,2.8,tidak,telur;kedelai,45
+Pempek,Seafood,"bawamg putih, ikan gabus, tepung sagu tani",gurih,50,10.1,0.3,1.6,tidak,ikan,120
+Dendeng Paru Balado,Daging,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, jahe, ketumbar, lengkuas, paru, serai, tomat",pedas asam,233,8.6,3.9,43.8,tidak,-,50
+Sambal Goreng Kentang Ampela Ayam,Ayam,"ayam, bawang merah, cabai merah, gula, kentang, tomat",pedas manis asam,104,3.3,0.4,22.6,tidak,-,60
+Semur Tahu Telur Tempe,Gulai & Semur,"bawang merah, bawang putih, cabai rawit, gula, kecap manis, merica, tahu, telur, tempe",pedas manis,528,44.3,27.8,30.3,ya,telur;kedelai,20
+Tongseng Ayam Santan,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, gula, jahe, kecap manis, kemiri, kentang, kerupuk, ketumbar, kubis, kunyit, lengkuas, merica, santan, serai, tomat",pedas manis asam,173,10.6,14.5,0.0,tidak,kedelai,45
+Gulai Daun Ubi,Gulai & Semur,"bawang merah, bawang putih, camer, daun salam, daun ubi singkong, kecombrang, kemiri, kunyit, santan, serai",gurih,852,12.4,88.0,18.2,ya,-,10
+Opor Ayam Bumbu Kuning,Gulai & Semur,"ayam, bawang merah, bawang putih, daun jeruk, daun salam, gula, gula merah, jahe, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai",pedas manis gurih,234,8.7,16.3,14.0,tidak,-,45
+Pepes Tahu Jamur Kuping Udang,Seafood,"bawang merah, bawang putih, daun jeruk, daun pisang, daun salam, jahe, jamur, kemiri, ketumbar, kunyit, lengkuas, merica, tahu, telur, tomat, udang laut",pedas asam gurih,121,6.4,9.3,3.9,tidak,telur;udang;kedelai,60
+Sayur Asem Bumbu Iris,Sup,"asam jawa, bawang merah, bawang putih, daun salam, gula, jagung manis, labu siam, lengkuas, lonjor kacang panjang, tomat, wortel",manis asam,47,1.7,0.6,9.6,ya,-,20
+Pepes Tahu Udang,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun pisang, daun salam, kunyit, miri, tahu, telur, udang buang kulitnya",pedas,178,18.1,11.0,3.5,tidak,telur;udang;kedelai,60
+Nasi Tutug Tempe,Nasi,"balok tipis, bawang merah, bawang putih, gula, kemangi, kencur, tempe",manis segar,52,4.2,2.9,3.1,ya,kedelai,35
+Semur Telur Tahu,Gulai & Semur,"bawang merah, bawang putih, jahe, kecap manis, lengkoas, merica, serai, tahu, telur, tomat",pedas manis asam,123,4.0,10.7,3.5,ya,telur;kedelai,60
+Semur Telur Ayam,Gulai & Semur,"bawang merah, bawang putih, cabai merah, gula, kecap manis, kemiri, merica, telur",pedas manis gurih,36,0.0,3.7,0.7,ya,telur;kedelai,30
+Kue Rangi Gula Pasir,Dessert,"gula, kelapa, tepung tapioka",manis,182,0.6,0.2,44.1,ya,-,45
+Semur Telur Puyuh Kentang,Gulai & Semur,"bawang merah, bawang putih, daun salam, gula merah, kecap manis, kentang, ketumbar, lengkuas, merica, pala, serai, telur",pedas manis,74,2.5,0.7,14.8,ya,telur;kedelai,30
+Celimpungan,Sup,"bawang merah, bawang putih, daun bawang, ebi, jeruk nipis, kemiri, kunyit, merica, pempek tekwan, sambal, santan",pedas asam gurih,169,3.3,17.3,2.9,tidak,udang,60
+Kentang Telur Balado,Telur,"bawang merah, bawang putih, cabai merah, kecap manis, kentang, telur, tomat",pedas manis asam,1243,49.0,53.5,146.6,ya,telur;kedelai,45
+Kare Ayam Jawa Timur,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, jintan, ketumbar, kunyit, lengkuas, merica, santan, serai, tahu, telur",pedas manis gurih,232,13.0,18.4,5.4,tidak,telur;kedelai,60
+Opor Kuning Telur Dada Ayam,Gulai & Semur,"ayam, bawang merah, bawang putih, daun salam, gula, jintan, kemiri, ketumbar, kunyit, lengkuas, merica, santan, serai, telur",pedas manis gurih,321,12.9,24.3,13.1,tidak,telur,45
+Gangan Asam Banjar,Sup,"asam jawa, bawang merah, bawang putih, ikan baung, jeruk nipis, kacang panjang, kemiri, kubis, kunyit, lengkuas, serai, terasi, timun, tomat",asam gurih segar,185,22.8,8.3,5.0,tidak,udang;ikan,45
+Gulai Belacan Udang Riau,Gulai & Semur,"asam jawa, bawang merah, bawang putih, belacan, cabai merah, cabai rawit, daun bawang, daun jeruk, daun salam, gula, kemiri, santan, serai, udang, wortel",pedas manis asam,809,39.2,45.5,62.4,tidak,udang,45
+Semur Ayam Daun Bawang,Gulai & Semur,"ayam, bawang merah, bawang putih, cengkeh, daun bawang, gula, kecap manis, ketumbar, margarin, merica, pala",pedas manis,302,17.8,24.9,1.7,tidak,kedelai,60
+Tahu Walik Bakso Goreng,Sup,"ayam, bawang putih, gula, merica, tahu, telur, tepung tapioka, udang",pedas manis,136,5.1,1.9,25.0,tidak,telur;udang;kedelai,40
+Soto Ayam Lamongan,Sup,"ayam, bawang merah, bawang putih, bihun jagung, daun bawang, daun jeruk, daun salam, gula, jahe, kemiri, kubis, kunyit, serai, tauge, telur",pedas manis gurih,662,13.9,67.2,2.3,tidak,telur;gluten,60
+Oseng Ayam Sambal Matah,Ayam,"ayam, bawang merah, cabai rawit, merica, serai, terasi",pedas gurih,760,13.9,79.4,0.1,tidak,udang,30
+Rica-Rica Ayam Kuning Daun Kemangi,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun salam, gula, jahe, kemangi, kemiri, ketumbar, kunyit, serai",pedas manis gurih,235,11.8,16.8,9.4,tidak,-,60
+Bakso Tempe,Sup,"bawang putih, gula, merica, telur, tempe, tepung tapioka",pedas manis,216,9.6,8.1,27.7,ya,telur;kedelai,60
+Tongseng Ayam,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai hijau, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, jintan, kecap manis, kemiri, ketumbar, kubis, kunyit, lengkuas, serai, tomat",pedas manis asam,144,8.8,12.1,0.0,tidak,kedelai,45
+Ayam Balado Kentang,Ayam,"ayam, bawang merah, cabai merah, kentang, tomat",pedas asam,105,5.0,4.8,11.0,tidak,-,25
+Rendang Ayam Serundeng,Ayam,"ayam, bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jintan, kelapa, kunyit, lengkuas, pala, santan, serai",pedas manis gurih,769,30.9,70.6,8.4,tidak,-,45
+Semur Telor,Gulai & Semur,"bawang merah, bawang putih, daun salam, kecap manis, merica, telur",pedas manis,228,14.4,10.0,19.1,ya,telur;kedelai,45
+Ayam Goreng Balado,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, gula, jahe, jengkol, kunyit",pedas manis,538,24.1,23.8,55.4,tidak,-,45
+Balado Kentang Ikan Rebus,Seafood,"bawang merah, bawang putih, cabai merah, daun salam, gula merah, ikan, kentang, lengkuas, tomat",pedas manis asam,558,17.2,3.2,119.0,tidak,ikan,30
+Rawon Ayam,Sup,"ayam, daun jeruk, daun salam, gula, lengkuas, serai",manis segar,303,18.1,24.5,2.8,tidak,-,30
+Ayam Asam Manis Banjar,Ayam,"ayam, bawang bombay, bawang merah, bawang putih, cabai hijau, cabai merah, daun bawang, gula, kecap manis, merica, saus tiram, saus tomat, tomat",pedas manis asam,193,10.8,12.3,10.2,tidak,kedelai;kerang,50
+Balado Jengkol Dan Ikan Asin,Seafood,"bawang merah, bawang putih, cabai rawit, ikan asin, jengkol, jeruk nipis, rimbang, terong, tomat",pedas asam,97,9.4,0.6,13.0,tidak,ikan,35
+Pepes Ikan Selar,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun pisang, daun salam, ikan selar, jahe, jeruk nipis, kemangi, kemiri, ketumbar bijian, kunyit, serai, tomat",pedas asam gurih,510,91.3,12.2,3.0,tidak,ikan,60
+Ayam Sambal Hijau,Ayam,"ayam, bawang merah, bawang putih, cabai hijau, cabai rawit, daun jeruk, gula, tomat",pedas manis asam,176,10.3,12.0,6.9,tidak,-,60
+Bakso Ayam,Sup,"ayam, bawang bombay, bawang putih, daun bawang, jamur, merica, soun, telur, wortel",pedas,185,9.0,9.5,16.1,tidak,telur,60
+Pepes Ikan Tongkol,Seafood,"bawang merah, bawang putih, cabai merah, cabai rawit, gula, ikan tongkol, jahe, kemiri",pedas manis gurih,171,9.3,11.0,8.6,tidak,ikan,45
+Tahu Bakso Ayam,Sup,"ayam, bawang merah, bawang putih, daun bawang, kecap asin, merica, saus tiram, tahu, telur, tepung tapioka",pedas gurih,173,10.6,14.5,0.0,tidak,telur;kedelai;kerang,45
+Gulai Telur Terong,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, jahe, jintan, kunyit, lengkuas, merica, santan, serai, telur, terong",pedas manis gurih,498,10.1,41.5,26.2,ya,telur,30
+Semur Telor Dadar,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun salam, gula, kecap manis, kemiri, lengkuas, merica, telur, tepung terigu, tomat",pedas manis asam,245,10.4,17.3,12.1,ya,telur;kedelai;gluten,30
+Bolu Sarang Semut,Dessert,"garem, gula, margarin, telur, tepung tapioka, tepung terigu",manis,163,1.2,6.3,24.6,ya,telur;gluten,60
+Gulai Telur Bebek Mandailing,Gulai & Semur,"bawang merah, bawang putih, cabai merah, daun jeruk, daun salam, gula, kacang panjang, kemiri, kunyit, lengkuas, santan, telur",pedas manis gurih,881,9.9,87.9,16.5,ya,telur,30
+Ayam Geprek Sambal Matah,Ayam,"ayam, bawang merah, cabai rawit, jeruk nipis, terasi",pedas asam gurih,853,34.9,74.1,12.7,tidak,udang,30
+Ayam Suwir Balado,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, gula, saus tiram, tomat",pedas manis asam,255,14.4,18.0,8.9,tidak,kerang,45
+Sup Bakso,Sup,"bakso, bawang merah, bawang putih, buncis, daun bawang, kubis, merica, seledri, wortel",pedas,93,1.3,7.6,5.8,tidak,gluten,30
+Ayam Woku,Ayam,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun bawang, daun jeruk, daun pandan, daun salam, gula, jahe, jeruk nipis, kemangi, kemiri, kunyit, merica, serai, tomat",pedas manis asam,1145,54.0,88.5,36.6,tidak,-,90
+Gulai Kepala Ikan Kakap,Gulai & Semur,"asam jawa, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula merah, jahe, kacang panjang, kemiri, kepala kakap merah, kunyit, lengkuas, santan, serai",pedas manis asam,288,7.2,23.1,15.4,tidak,ikan,40
+Ayam Asam Manis Banjar Telur,Ayam,"asam jawa, ayam, bawang bombay, bawang merah, bawang putih, cabai merah, cabai rawit, gula merah, kecap manis, saus tomat, telur, tomat",pedas manis asam,613,19.9,49.7,22.5,tidak,telur;kedelai,30
+Gangan Asam Banjar Iwak Haruan,Sup,"bawang merah, bawang putih, cabai hijau, gula, ikan gabus, jahe, kacang panjang, kemiri, kubis, kunyit, lengkuas, serai, terasi, timun, tomat",pedas manis asam,359,34.6,14.7,22.6,tidak,udang;ikan,25
+Pais Manis Iwak Patin,Seafood,"bawang merah, bawang putih, belimbing wuluh, cabai hijau, cabai merah, daun pisang, gula, ikan patin, jeruk nipis, serai",pedas manis asam,157,17.5,6.7,6.6,tidak,ikan,30
+Bubur Ayam Banjar,Nasi,"ayam, bawang merah, bawang putih, beras, bunga lawang, cengkeh, daun bawang, gula, jahe, kapulaga, kerupuk, merica, pala, sambal, seledri, telur, wortel",pedas manis,394,13.6,13.4,54.8,tidak,telur,45
+Lontong Sayur,Nasi,"bawang merah, bawang putih, cabai merah, daun salam, gula, ke tumbar, kemiri, kunyit, labu siam, lengkuas, santan, tahu, tempe, udang",pedas manis gurih,296,9.5,28.6,4.7,tidak,udang;kedelai,65
+Pempek Dos,Seafood,"asam jawa, bawang merah, bawang putih, cabai rawit, ebi, gula, gula merah, merica, telur, tepung beras, tepung tapioka, tepung terigu",pedas manis asam,663,2.7,0.6,161.0,tidak,telur;udang;gluten,75
+Nasi Kuning Banjar,Nasi,"ayam, bawang merah, bawang putih, beras, cabai merah, daun jeruk, daun pandan, daun salam, gula, gula merah, jahe, kemiri, kencur, ketumbar, kunyit, margarin, santan, serai, telur, terasi",pedas manis gurih,1319,36.5,67.6,145.3,tidak,telur;udang,60
+Pepes Tahu Ikan Salem,Seafood,"bawang merah, bawang putih, cabai merah, daun bawang, daun pisang, ikan salem, kemangi, lengkuas, merica, serai, tahu, telur, tomat",pedas asam segar,130,9.1,6.9,9.0,tidak,telur;ikan;kedelai,90
+Bolu Karamel Kopi,Dessert,"gula, kopi, krim, telur, tepung terigu",manis,1277,24.4,72.4,150.5,ya,telur;gluten,60
+Gulai Hati Ampela Minang,Gulai & Semur,"ayam, bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, jahe, ketumbar, kunyit, lengkuas, merica, rempelo, santan, serai",pedas manis gurih,843,14.1,76.6,37.6,tidak,-,30
+Gulai Ikan Tongkol,Gulai & Semur,"bawang merah, bawang putih, cabai merah, cabai rawit, daun jeruk, daun salam, gula, ikan tongkol, kemiri, lengkuas, merica, santan, serai",pedas manis gurih,317,21.7,16.9,20.8,tidak,ikan,30
+Sayur Lodeh,Sup,"bawang merah, bawang putih, cabai hijau, daun jeruk, daun salam, gula, jagung, kacang panjang, kemiri, kubis, labu siam, santan, terasi, terong, wortel",pedas manis gurih,776,24.4,48.7,63.0,tidak,udang,60
