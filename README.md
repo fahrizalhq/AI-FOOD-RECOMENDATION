@@ -1,8 +1,18 @@
 # AI FOOD – Sistem Rekomendasi Makanan Indonesia
 
-Aplikasi web yang merekomendasikan menu masakan Indonesia berdasarkan kemiripan bahan, cita rasa, kategori, dan kandungan gizi (content-based filtering). Dibangun dengan Python dan Streamlit.
+Aplikasi web yang merekomendasikan menu masakan berdasarkan kemiripan bahan, cita rasa, kategori, dan kandungan gizi (content-based filtering). Dibangun dengan Python dan Streamlit.
 
 **Demo:** https://ai-food-recomendation-9sfwmpqnqi9nqs9gh7x6wv.streamlit.app/
+
+## Latar Belakang
+
+Masakan Indonesia sangat beragam, sehingga memilih menu yang cocok dengan selera, bahan favorit, batas kalori, atau alergi sering membingungkan. Proyek ini membantu pengguna menemukan menu serupa tanpa membutuhkan data riwayat pengguna: rekomendasi dihitung dari kemiripan atribut antar menu.
+
+## Tujuan
+
+- Membangun sistem rekomendasi makanan yang dapat diakses lewat aplikasi web.
+- Membandingkan lima konfigurasi model (Cosine Similarity dan KNN) dengan Precision@K, Coverage, dan Diversity.
+- Menganalisis pengaruh bobot kandungan gizi terhadap kualitas rekomendasi.
 
 ## Fitur
 
