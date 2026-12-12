@@ -66,8 +66,12 @@ python -m streamlit run app.py
 - Evaluasi hanya berdasarkan kesamaan kategori, belum ada uji ke pengguna.
 - Dataset tidak memuat harga, sehingga tidak ada filter anggaran.
   
+
 ## Tampilan
 
+![Halaman utama](scrensoot%20hasil/beranda.png.png)
+![Hasil rekomendasi](scrensoot%20hasil/hasil.png.png)
+![Evaluasi model](scrensoot%20hasil/eval.png.png)
 
 
 ## Penyusun
