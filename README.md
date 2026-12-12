@@ -68,9 +68,7 @@ python -m streamlit run app.py
   
 ## Tampilan
 
-![Halaman utama](tangkapan%20layar%20hasil/beranda.png.png)
-![Hasil rekomendasi](tangkapan%20layar%20hasil/hasil.png.png)
-![Evaluasi model](tangkapan%20layar%20hasil/eval.png.png)
+
 
 ## Penyusun
 
