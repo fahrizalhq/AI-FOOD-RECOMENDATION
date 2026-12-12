@@ -2,7 +2,7 @@
 
 Aplikasi web yang merekomendasikan menu masakan Indonesia berdasarkan **kemiripan bahan, cita rasa, kategori, dan kandungan gizi** (*content-based filtering*). Dibangun dengan Python dan Streamlit.
 
-**Demo:** [isi alamat aplikasi di sini, misalnya https://namaapp.streamlit.app]
+**Demo:** https://ai-food-recomendation-9sfwmpqnqi9nqs9gh7x6wv.streamlit.app/
 
 ## Fitur
 
@@ -12,7 +12,7 @@ Aplikasi web yang merekomendasikan menu masakan Indonesia berdasarkan **kemiripa
 - **Pilihan algoritma:** Cosine Similarity atau K-Nearest Neighbors (jarak cosine atau euclidean), dengan bobot gizi yang bisa diatur.
 - **Evaluasi model:** membandingkan lima konfigurasi dengan Precision@K, Coverage, dan Diversity langsung dari aplikasi.
 
-## Cara kerja singkat
+## Cara kerja 
 
 1. Bahan, cita rasa, dan kategori setiap menu diubah menjadi vektor dengan **TF-IDF**.
 2. Kalori, protein, lemak, dan karbohidrat dinormalisasi **Min-Max**, diberi bobot, lalu digabung dengan vektor teks.
@@ -55,8 +55,6 @@ requirements.txt
 
 ## Menjalankan di komputer (opsional)
 
-Aplikasi sudah dapat dibuka lewat alamat demo di atas. Bagian ini hanya untuk yang ingin menjalankannya sendiri (butuh Python 3.9 atau lebih baru):
-
 ```bash
 pip install -r requirements.txt
 python -m streamlit run app.py
@@ -67,7 +65,16 @@ python -m streamlit run app.py
 - Label turunan belum divalidasi secara manual.
 - Evaluasi hanya berdasarkan kesamaan kategori, belum ada uji ke pengguna.
 - Dataset tidak memuat harga, sehingga tidak ada filter anggaran.
+  
+## Tampilan
+
+![Halaman utama](screenshots/beranda.png)
+![Hasil rekomendasi](screenshots/hasil.png)
+![Evaluasi model](screenshots/eval.png)
 
 ## Penyusun
 
-[Nama] · [NIM] · [Mata kuliah] · [Institusi]
+Muhammad Daffa Firmansyah (25051204219) 
+Achmad Zidan Firmansyah (25051204142) 
+M. Fahrizal haqq (25051204099)
+Mochamad Afrizal Santoso (25051204233)
