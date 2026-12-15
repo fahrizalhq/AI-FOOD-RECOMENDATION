@@ -1,6 +1,5 @@
 """
-PUSAT PENGATURAN — ubah nilai di sini untuk bereksperimen.
-Semua file lain (recommender.py, evaluate.py, app.py) membaca dari sini.
+
 """
 
 
