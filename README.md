@@ -71,7 +71,7 @@ logo ai.jpeg, latar.jpeg
 requirements.txt
 ```
 
-## Menjalankan di komputer (opsional)
+##  (opsional)
 
 ```bash
 pip install -r requirements.txt
