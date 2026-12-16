@@ -3,6 +3,14 @@
 Aplikasi web yang merekomendasikan menu masakan berdasarkan kemiripan bahan, cita rasa, kategori, dan kandungan gizi (content-based filtering). Dibangun dengan Python dan Streamlit.
 
 **Demo:** https://ai-food-recomendation-9sfwmpqnqi9nqs9gh7x6wv.streamlit.app/
+## Pembagian Tugas
+
+| Nama | Peran | Tugas |
+|---|---|---|
+| Muhammad Daffa Firmansyah | Project Manager & Integrasi Aplikasi | Mengoordinasikan proyek, mengatur pembagian tugas dan jadwal, memantau progres, serta menggabungkan seluruh komponen (data, model, dan aplikasi web) menjadi satu sistem. |
+| Achmad Zidan Firmansyah | AI Model Development | Membangun model rekomendasi *content-based filtering* (TF-IDF dan Cosine Similarity) dan KNN (jarak cosine dan euclidean) berdasarkan kemiripan bahan dan kebutuhan gizi. |
+| M Fahrizal Haqq | Dataset & Preprocessing | Mengumpulkan dataset resep dan gizi makanan Indonesia, membersihkan data (duplikat, nilai kosong, penulisan bahan), dan melengkapi kolom kategori, cita rasa, vegetarian, dan alergen. |
+| Mochamad Afrizal Santoso | Application Development & Testing | Memastikan pilihan antara dua algoritma dan semua filter (alergi, vegetarian, kalori) berjalan, serta menguji dan mengevaluasi hasil rekomendasi. |
 
 ## Latar Belakang
 
